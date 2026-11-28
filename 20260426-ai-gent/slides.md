@@ -28,7 +28,7 @@ p { text-align: right; }
 
 ### LLM Engine
 * 3대장
-    * OpenAI GPT 계열
+      * OpenAI GPT 계열
     * Claude 계열
     * Gemini 계열
 * 가성비/경량 모델

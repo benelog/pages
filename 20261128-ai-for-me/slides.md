@@ -1,0 +1,742 @@
+---
+theme: ../themes/green
+title: 나를 위한 AI
+---
+
+# 나의, 나를 아는, 나를 위한 AI
+
+---
+
+## 강의 개요
+
+
+---
+class: cover-grid
+---
+
+## 오늘 나눌 이야기
+
+---
+
+* 최근 AI 에이전트의 변화
+* AI로 한 일 : 글쓰기 
+* AI로 한 일 : 앱 개발
+* 미래를 위해 무엇을 해야 할까?
+
+---
+
+## 최근 AI 에이전트의 변화
+
+---
+class: quote-columns timeline
+---
+
+### AI는 얼마나 큰 변화인가
+
+> AI는 인류가 다루는 가장 중요한 일 중 하나다. 전기나 불보다도 더 심대하다.
+>
+> 순다르 피차이(Google CEO), 2018년 1월 대담 · [CNBC 보도](https://www.cnbc.com/2018/02/01/google-ceo-sundar-pichai-ai-is-more-important-than-fire-electricity.html)
+
+> AI의 발전은 마이크로프로세서, PC, 인터넷, 휴대전화의 탄생만큼이나 근본적인 변화다.
+>
+> 빌 게이츠, [The Age of AI has begun](https://www.gatesnotes.com/The-Age-of-AI-Has-Begun) (2023.3.21)
+
+* **약 100만 년 전** 불 *불을 다룬 가장 오래된 흔적*
+* **1882** 전기 *첫 상업용 발전소*
+* **1969** 인터넷 *ARPANET 첫 연결*
+* **1971** 마이크로프로세서 *Intel 4004*
+* **1973** 휴대전화 *첫 휴대전화 통화*
+
+<!--
+원문
+- Sundar Pichai (2018년 1월, 샌프란시스코 타운홀 대담, 진행 Kara Swisher):
+  "AI is one of the most important things humanity is working on. It is more profound than, I dunno, electricity or fire."
+  https://www.cnbc.com/2018/02/01/google-ceo-sundar-pichai-ai-is-more-important-than-fire-electricity.html
+- Bill Gates, "The Age of AI has begun" (2023-03-21):
+  "The development of AI is as fundamental as the creation of the microprocessor, the personal computer, the Internet, and the mobile phone."
+  https://www.gatesnotes.com/The-Age-of-AI-Has-Begun
+
+연표 참고
+- 불: 약 100만 년 전, 남아공 원더워크 동굴에서 불을 다룬 흔적. 일상적인 사용은 약 40만 년 전부터.
+- 전기: 1800 볼타 전지, 1831 패러데이 전자기 유도, 1879 에디슨 전구, 1882 에디슨 펄 스트리트 발전소(뉴욕, 첫 상업용 중앙 발전소).
+- 인터넷: 1969.10.29 ARPANET 첫 메시지(UCLA → SRI), 1983.1.1 TCP/IP 전환.
+- 마이크로프로세서: 1971.11 Intel 4004.
+- 휴대전화: 1973.4.3 모토로라 마틴 쿠퍼의 첫 휴대전화 통화, 1983 첫 상용 휴대전화 DynaTAC 8000X.
+- (게이츠 인용에 있는 PC: 1981 IBM PC)
+-->
+
+---
+
+### AI 채팅 서비스 vs AI Agent
+
+![](./ai-gent-flow.png)
+
+<style>
+img { height: 420px; }
+</style>
+
+<!--
+benelog/pages 의 20260426-ai-gent 발표에서 가져옴. 원본 다이어그램: ./ai-gent-flow.drawio
+-->
+
+---
+
+### 클라우드 위의 내 컴퓨터
+
+![](./dots.jpg)
+
+<style>
+img { height: 450px; }
+</style>
+
+---
+
+### 그렇다면 맥미니는 괜히 산 것인가?
+* 클라우드 위 내  PC의 한계
+    * 상대적 저사항
+    * 항상 켜 있지 않을 가능성 높음 -> 필요할 때 할당
+    * 직접 설치한 프로그램을 유지하기 어려울 수도 있음 
+* 역할 분담
+    * 클라우드 위의 PC : 간헐적 요청 작업
+    * 내가 산 내 PC : 집중적 고사양 작업 (예: 앱개발)
+
+---
+layout: two-cols-header
+---
+
+### AI 에이전트 간의 대화
+
+::left::
+
+![](./pickle-1.jpg)
+
+::right::
+
+![](./pickle-2.jpg)
+
+<style>
+img { height: 460px; }
+</style>
+
+<!--
+원본 스크린샷: ./pickle.jpg (위아래 두 장으로 나눔)
+-->
+
+---
+layout: two-cols-header
+---
+
+### 사람은 AI 팀의 관리자가 된다
+
+::left::
+
+* 기술이 발전할수록 지식 근로자의 일은 이전 시대 **관리자의 일**에 가까워졌다
+* PC 보급 전에는 종이 위에서 손으로 정보를 처리했다
+* 이제 말단 작업자는 AI, 사람은 **AI 팀의 관리자**
+
+::right::
+
+![](./d2-gm-before-cad.jpg)
+
+CAD 도입 전 General Motors의 기술자들 (이미지 출처: ArchDaily)
+
+<!--
+출처: 정상혁, 'AI 시대의 개발자를 꿈꾸는 학생 개발자에게', 네이버 D2 https://d2.naver.com/helloworld/1975819
+-->
+
+---
+
+### 관리자로서 AI에게 해 주는 일
+
+‘작업자’를 ‘AI 에이전트’로 바꿔 읽으면, 전통적인 관리자의 일이 이제는 모두의 일이 된다
+
+* 목표와 배경, 추구하는 가치, 평가 기준을 제시한다
+* 참조할 정보가 어디에 있는지 알려 주어 정보 탐색 비용을 줄여 준다
+* 역할을 명확히 정의해 일을 나눈다
+    - 작업자별 장점과 비용(과금액)을 고려해서
+    - 컨텍스트가 지나치게 넓어지지 않고, 전환은 최소화되도록
+* 의사결정자와 작업자 사이에 빠른 피드백 사이클을 만든다
+
+---
+
+### 사람만이 책임을 질 수 있다
+
+![](./d2-approval-stamps.png)
+
+* AI가 모든 작업을 해 줘도, 그 결과물을 세상에 내보내는 **결정은 사람이 내린다**
+* 그 영향에 대한 책임은 AI에게 지시하고 **최종 승인한 사람**에게 돌아간다
+* 책임이 큰 일일수록 사람이 직접 살펴볼 가치가 커진다
+
+<style>
+img { height: 200px; margin: 0.5rem 0 1.2rem; }
+</style>
+
+<!--
+글에서의 예: 수억 원의 돈을 처리하는 배치 잡에서 AI가 만든 코드가 완벽하다고 가정하고 배포하는 행위는 기댓값이 크게 마이너스인 도박.
+Anthropic 팀은 풀 리퀘스트 위험도를 세 단계로 나눠 사람 승인 인원을 달리하고, 에이전트의 승인은 사람의 승인으로 인정하지 않는다.
+-->
+
+---
+
+### 사람이 더 잘하는 일
+
+* **소통과 공감**
+    - AI는 사람이 정한 방향을 증폭한다. 실행이 빨라질수록 방향을 맞추는 소통이 병목이 된다
+* **AI가 모르는 정보 끌어내기**
+    - 조직의 암묵적인 전제, 이해관계자 사이의 온도 차, 사람을 만나 떠오르는 영감
+* **높은 기준과 조합**
+    - 보편적인 수준보다 높은 기준을 제시하고, 여러 관점의 기준을 목적에 맞게 골라 결정한다
+* **사람의 역할을 정하는 결정**도 사람의 일
+
+---
+
+### 직무 체계의 변화
+
+* AI로 특정 기술 스택의 진입 장벽이 낮아짐
+    - 특정 스택이나 레이어를 다룬다는 사실만으로는 차별화된 전문성으로 인정받기 어려움
+* ‘백엔드/프런트엔드’ 구분 대신 ‘프로덕트 엔지니어’로 역할이 통합되는 흐름
+    - 스스로 할 일을 찾아 만드는 프로덕트 엔지니어를 채용하는 스타트업 (WorkOS, Linear)
+    - 스타트업이 프런트엔드와 백엔드 개발자를 따로 뽑는 미래는 예상하기 어렵다는 전망
+    - 출처: [The Pragmatic Engineer (2026.1)](https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what)
+
+<!--
+출처: Gergely Orosz, "When AI writes almost all code, what happens to software engineering?", The Pragmatic Engineer, 2026년 1월 6일.
+https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what
+첫 항목은 D2 글 'AI 시대의 개발자를 꿈꾸는 학생 개발자에게'의 'AI 시대에도 백엔드 개발자 직군이 유지될까요?' 답변을 바탕으로 함.
+-->
+
+---
+
+### 대기업이 AI 시대에 불리한 점
+
+* **엄격한 보안 요건**
+    - 새 도구 도입에도 신중한
+    - 이미 도입한 도구의 기능 제한 (예: 휴대폰으로 에이전트 제어)
+* **기존의 조직 구조, 의사결정 체계**
+    - 실행은 AI로 빨라져도, 이해관계자가 많을수록 방향을 맞추고 승인받는 데 시간이 든다
+
+---
+
+## AI와 함께 글쓰기
+
+---
+
+### 회사 블로그 기고
+
+-  [AI 시대의 개발자를 꿈꾸는 학생 개발자에게](https://d2.naver.com/helloworld/1975819) (네이버 D2, 2026.10.27)
+    - 15만회 이상 조회 
+    - [조선일보 보도](https://www.chosun.com/economy/tech_it/2026/10/29/6C27HIX54ZC6BNHUYVQN3E2SS4/) (2026.10.29)
+
+> 29일 네이버 기술 블로그 D2에 따르면, 정상혁 네이버 기술 조직 리더는 지난 27일 ‘AI 시대의 개발자를 꿈꾸는 학생 개발자에게’라는 글을 공개했다. 2018년 쓴 ‘백엔드 개발자를 꿈꾸는 학생 개발자에게’의 후속편이다. 정 리더는 옛 글만 접한 학생들에게 현재 상황에 맞지 않는 정보를 줄 수 있다는 우려에 지난해 말 학생들의 질문을 받아 새 글을 썼다고 설명했다.
+
+
+---
+
+### 책 집필
+
+책 『[AI 에이전트와 스프링 배치를 활용한 배치 엔지니어링](https://wikibook.co.kr/spring-batch-with-ai/)』 (위키북스, 2026.11.12)
+
+[![](./spring-batch-with-ai.jpg)](https://wikibook.co.kr/spring-batch-with-ai/)
+
+<style>
+img { height: 360px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); }
+</style>
+
+<!--
+도서 정보: https://wikibook.co.kr/spring-batch-with-ai/ (ISBN 9791158397111)
+YES24: https://www.yes24.com/product/goods/199971666
+-->
+
+---
+
+### AI와 글 쓰기하면서 느낀 점
+* 핵심 주장, 큰 논리적 구조는 사람이 잡아야
+    * 안 그러면  
+* AI가 잘 하는 일
+    * 자료 조사
+    * 사실 확인
+    * 논리적 구조 검증
+* 여러 LLM 간의 상호 검토도 도움이 됨
+    * Claude와 Codex를 함께 사용 
+* Claude 말투를 그대로 남기지 말자
+    * [한국어 기술 글쓰기 공통 지침](https://github.com/benelog/korean-tech-writing/blob/main/skills/korean-tech-writing/SKILL.md)을 정의해서 사용
+
+## 프로그램 개발
+
+---
+layout: two-cols-header
+---
+
+### Flashcard
+
+::left::
+
+* **목적**: 영어 단어·문장을 카드로 외우는 학습 앱과, 이 앱으로 웹 개발을 설명하는 책
+* **기술 스택**
+    - Go, Gin, html/template, htmx, PWA
+    - 책: AsciiDoc
+* **인프라**
+    - Vercel (서버리스 함수)
+    - Supabase (PostgreSQL, OAuth)
+    - GitHub Pages (책)
+
+[benelog.github.io/flashcard](https://benelog.github.io/flashcard/) · [GitHub](https://github.com/benelog/flashcard)
+
+::right::
+
+![](./case-flashcard.png)
+
+---
+layout: two-cols-header
+---
+
+### Book Play
+
+::left::
+
+* **목적**: 삽화가 있는 영어 책으로 영어를 배우는 텍스트 어드벤처
+* **기술 스택**
+    - HTML, CSS, JavaScript (빌드 없음)
+    - Web Speech API, PWA
+    - 녹음 도구: Python, OpenAI TTS, Kokoro
+* **인프라**
+    - GitHub Pages, Netlify DNS
+
+[book-play.benelog.net](https://book-play.benelog.net/) · [GitHub](https://github.com/benelog/book-play)
+
+::right::
+
+![](./case-book-play.jpg)
+
+---
+layout: two-cols-header
+---
+
+### Habit Chain
+
+::left::
+
+* **목적**: 매일 칸을 채우며 습관의 사슬을 끊지 않게 돕는 기록 앱
+* **기술 스택**
+    - TypeScript, htmx
+* **인프라**
+    - Cloudflare Pages (`_worker.js`)
+    - DoltHub (버전 관리되는 DB)
+    - Netlify DNS
+
+[chain.benelog.net](https://chain.benelog.net/) · [GitHub](https://github.com/benelog/habit-chain)
+
+::right::
+
+![](./case-habit-chain.png)
+
+<style>
+img { max-height: 430px; }
+</style>
+
+---
+layout: two-cols-header
+---
+
+### TIL
+
+::left::
+
+* **목적**: Markdown으로 쓰는 Today I Learned 기록장
+* **기술 스택**
+    - Go (표준 `net/http`), htmx, PWA
+    - distroless 컨테이너 이미지
+* **인프라**
+    - Google Cloud Run (도쿄)
+    - Turso (도쿄)
+    - GitHub Actions (자동 배포)
+
+[til.benelog.net](https://til.benelog.net/) · [GitHub](https://github.com/benelog/til)
+
+::right::
+
+![](./case-til.png)
+
+<style>
+img { max-height: 430px; }
+</style>
+
+---
+layout: two-cols-header
+---
+
+### PDF Refinery
+
+::left::
+
+* **목적**: 스캔한 책 PDF에 OCR로 검색 가능한 텍스트를 입히는 명령줄 도구
+* **기술 스택**
+    - Python, PaddleOCR, pikepdf
+* **인프라**
+    - PyPI (GitHub Actions에서 배포)
+    - 실행은 내 PC에서
+
+[pypi.org/project/pdf-refinery](https://pypi.org/project/pdf-refinery/) · [GitHub](https://github.com/benelog/pdf-refinery)
+
+::right::
+
+![](./case-pdf-refinery.png)
+
+---
+layout: two-cols-header
+---
+
+### PDF Bindery
+
+::left::
+
+* **목적**: ScanSnap으로 스캔한 책을 PDF 한 권으로 묶고, OCR 텍스트를 고치는 리눅스 데스크톱 앱
+* **기술 스택**
+    - Go, Fyne
+    - OCR: PDF Refinery, Tesseract, Codex·Claude CLI
+* **인프라**
+    - 서버 없음 (내 PC에 설치)
+    - GitHub Actions (CI)
+
+[GitHub](https://github.com/benelog/pdf-bindery)
+
+::right::
+
+![](./case-pdf-bindery.png)
+
+---
+layout: two-cols-header
+---
+
+### Quick Basic 프로그램 보관소
+
+::left::
+
+* **목적**: 1990년대에 QuickBasic으로 만든 DOS 프로그램을 웹에서 다시 실행
+* **기술 스택**
+    - HTML, CSS, JavaScript
+    - Canvas, Web Audio
+* **인프라**
+    - GitHub Pages
+
+[qb-attic.benelog.net](https://qb-attic.benelog.net/) · [GitHub](https://github.com/benelog/qb-attic)
+
+::right::
+
+![](./case-qb-attic.png)
+
+---
+layout: two-cols-header
+---
+
+### 1997년 신촌 캠퍼스 산책 게임
+
+::left::
+
+* **목적**: 1997년의 연세대 신촌 캠퍼스를 걸어 다니는 웹 3D 게임
+* **기술 스택**
+    - three.js, Vite
+    - Blender Python 스크립트 (3D 에셋 생성)
+* **인프라**
+    - GitHub Pages
+    - Cloudflare Workers (쪽지 쓰기)
+    - DoltHub
+
+[yonsei-1997.benelog.net](http://yonsei-1997.benelog.net/) · [GitHub](https://github.com/yonsei-reunion/campus-1997)
+
+::right::
+
+![](./case-campus-1997.jpg)
+
+---
+layout: two-cols-header
+---
+
+### 갈무리 보관소
+
+::left::
+
+* **목적**: 1990년대 PC통신 갈무리 글을 옛 통신 프로그램 '이야기 5.3' 화면으로 보여 주는 사이트
+* **기술 스택**
+    - HTML, CSS, JavaScript
+    - Web Audio (모뎀 접속음 합성)
+    - Python (글 변환)
+* **인프라**
+    - GitHub Pages
+
+[atdt.benelog.net](https://atdt.benelog.net/) · [GitHub](https://github.com/benelog/atdt)
+
+::right::
+
+![](./case-atdt.png)
+
+---
+layout: two-cols-header
+---
+
+### ABC 도서관
+
+::left::
+
+* **목적**: 북클럽 밴드 글에서 책을 찾아 책·저자·태그별로 보여 주는 사이트
+* **기술 스택**
+    - Go, htmx, Bun (PostgreSQL)
+    - Playwright (밴드 읽기), Claude API (책 정보 추출)
+* **인프라**
+    - Firebase Hosting, Cloud Run (웹, 배치 Job)
+    - Cloud Scheduler, Neon (PostgreSQL)
+
+[abc-lib.web.app](https://abc-lib.web.app/) · [GitHub](https://github.com/yonsei-reunion/abc-library)
+
+::right::
+
+![](./case-abc-library.png)
+
+
+---
+
+## 종합 소감
+
+---
+
+### 마무리 못한 작업
+* 책
+    * https://benelog.github.io/flashcard/
+    * https://benelog.github.io/llm-principles/
+    * https://benelog.github.io/spring-jdbc-book/
+* 개발 도구
+    * https://spider-sense.benelog.net/demo/ 
+    * https://spider-silk.benelog.net/ 
+
+---
+
+### 느낀 점
+* 만드는 재미가 있다.
+    * 책임 없는 쾌락
+    * 코드는 잘 안 본다.
+* AI의 초안과 만족하고 배포할 수 있는 수준의 차이는 크다.
+    * 많은 버그 갯수 :https://github.com/benelog/spider-sense/issues?q=is%3Aissue+state%3Aclosed
+* 내가 만들고 나도 안 쓰는 도구도 많아진다.
+* 발산은 쉽고 마무리는 어렵다
+
+---
+
+### 만족도가 가장 높았던 활동은?
+* 과거 블로그글 최신화
+* 과거 자료 정리
+* 동창회 활동
+    * https://yonsei-1997.benelog.net/
+    * http://abc-lib.web.app/
+* 오픈 소스 기여
+    * https://benelog.net/opensource/
+
+---
+
+## 무료 인프라
+
+---
+class: cover-grid
+---
+
+### 개념을 알기 위한 추천 도서
+
+* [![](https://image.yes24.com/goods/187173505/XL)](https://www.yes24.com/product/goods/187173505) **바이브 코더를 위한 최소한의 AI/IT 지식**
+
+---
+
+### 필요한 인프라
+
+AI로 만든 개인 앱을 무료로 운영하라면
+
+* **정적 페이지 서빙** : 고정된 컨텐츠만 공유한다면 이 것만 있어도 됨.
+    * GitHub Pages
+    * Surge.sh
+    * Netlify
+* **앱 서버**, **DB**: 데이터 저장까지 필요 할때
+* AI와의 대화를 통해 무료 인프라를 찾으면 됨
+
+---
+
+### 앱 서버를 고르는 기준
+
+* **카드 등록**: 무료 한도만 써도 결제 수단을 요구하는 곳이 많다
+* **상시 가동**: 유휴 시 잠드는 곳은 다음 요청이 30초~1분을 기다린다
+* **리전**: 한국과 가까운 리전을 무료로 쓸 수 있는가
+* **도메인**: 무료 플랜에서 내 도메인을 붙일 수 있는가
+
+---
+
+### 카드 없이 쓰는 앱 서버
+
+| 서비스 | 무료 한도 | 주의할 점 |
+|---|---|---|
+| [Cloudflare Workers](https://developers.cloudflare.com/workers/platform/pricing/) | 하루 요청 10만, 호출당 CPU 10ms | V8 런타임 전용. 잠들지 않음 |
+| [Render](https://render.com/docs/free) | 512MB RAM, 0.1 CPU, 월 750시간 | 15분 유휴 후 정지, 깨는 데 30초~1분 |
+| [Hugging Face Spaces](https://huggingface.co/pricing) | 2 vCPU, 16GB RAM | 공개 Space만. 유휴 시 정지 |
+| [Back4app Containers](https://www.back4app.com/pricing/container-as-a-service) | 컨테이너 1개, 256MB RAM | 임시 URL이 만료되면 배포가 삭제됨 |
+| [Vercel](https://vercel.com/pricing) Hobby | 함수 호출 월 100만, 전송 월 100GB | 비상업 용도. 프런트엔드 특화 |
+| [Netlify](https://www.netlify.com/pricing/) | 대역폭 월 100GB, 빌드 300분 | 정적 호스팅·프록시용. Go 함수는 2027.7 종료 |
+
+<style>
+table { font-size: 21px; }
+</style>
+
+<!--
+- Render, Vercel Hobby 는 '대체로' 카드 불필요.
+- Cloudflare Workers: 정적 자산 요청은 무제한 무료. 번들 3MB(gzip), 메모리 128MB.
+- Hugging Face Spaces: SDK를 docker 로 지정하면 임의의 Dockerfile 을 돌릴 수 있다. 포트 7860. 영구 스토리지는 유료.
+- Back4app: 대시보드에 'URL is temporary and will be live for 60 minutes' 표시. 만료되면 URL만이 아니라 배포가 삭제됨. 커스텀 도메인은 유료.
+- Netlify: Go 함수는 Lambda 호환 모드로만 동작하고, 2027-07-01부터 이 모드의 함수가 포함된 배포는 거부된다. Netlify Edge Function 월 100만 호출.
+-->
+
+---
+
+### 카드 등록이 필요한 앱 서버
+
+| 서비스 | 무료 한도 (월) | 주의할 점 |
+|---|---|---|
+| [Google Cloud Run](https://cloud.google.com/run/pricing) | 요청 200만, 180,000 vCPU-초 | 도쿄 리전(서울은 커스텀 도메인 직접 연결 불가). 결제 계정 연결 필수 |
+| [Azure Container Apps](https://azure.microsoft.com/pricing/details/container-apps/) | 요청 200만, 180,000 vCPU-초 | scale-to-zero. Cloud Run과 비슷 |
+| [AWS Lambda](https://aws.amazon.com/lambda/pricing/) | 요청 100만, 400,000 GB-초 | Lambda 런타임 인터페이스 구현 필요 |
+| [Oracle Cloud](https://www.oracle.com/cloud/free/) | ARM 4 OCPU, 24GB RAM | VM. Coolify·Dokploy를 올리면 무료 PaaS |
+| [Northflank](https://northflank.com/pricing) | 서비스 2개, 잡 2개, addon 1개 | 잠들지 않음. 무료 리전은 미국·유럽뿐 |
+
+<style>
+table { font-size: 21px; }
+</style>
+
+<!--
+- Cloud Run 메모리: 월 360,000 GiB-초. 결제 계정이 닫혀 있으면 API가 활성화되지 않는다(billingEnabled: False).
+- Azure Container Apps 메모리: 월 400,000 GiB-초. Dapr, 리비전 기반 트래픽 분할이 강점.
+- Oracle Cloud Always Free: 블록 스토리지 200GB. 무료 티어 중 사양이 가장 좋다. 리전별 ARM 재고 문제, 유휴 자원 회수 정책 주의.
+- Northflank: 'Developer Sandbox 사용 중에는 과금하지 않는다'고 하지만 카드 없이는 리소스를 못 만든다. 무료 컴퓨트 0.1 vCPU / 256MB. 아시아(싱가포르)는 유료.
+-->
+
+---
+
+### 앱 서버 고르기
+
+* 카드 없이 상시 가동 → **Cloudflare Workers**
+    - V8 런타임과 호출당 CPU 10ms 제약 안에서
+* 카드 없이, 잠들어도 괜찮다 → **Render**, **Hugging Face Spaces**
+* 결제 계정이 있고 응답 속도가 중요하다 → **Google Cloud Run** 도쿄 리전
+* 넉넉한 사양에 콜드스타트 없이 → **Oracle Cloud** VM + Coolify / Dokploy
+* 정적 사이트, 도메인, DNS → **Netlify**
+
+<!--
+Back4app Containers 가 유일한 후보였지만 임시 URL 만료 시 배포가 삭제되어 상시 운영은 불가. 카드 없는 짧은 데모용으로는 쓸 만하다.
+Go 서버라면 Netlify Functions 는 피할 것.
+-->
+
+---
+
+### Cloudflare Workers
+
+* 무료: 하루 요청 10만, 호출당 CPU 10ms, 카드 불필요
+    - CPU 시간 기준이라 외부 API 응답을 기다리는 시간은 세지 않는다
+    - 정적 자산 요청은 무제한 무료
+* 제약: 번들 3MB(gzip), 메모리 128MB, 파일 시스템 없음
+
+<!--
+- Workers Paid($5/월): 월 1천만 요청 + 3천만 CPU-ms, 호출당 CPU 최대 30초(설정 시 5분).
+- Go 는 GOOS=js GOARCH=wasm 으로 빌드하면 무료 번들 3MB를 금방 넘는다. TinyGo 권장.
+- Postgres/MySQL 같은 TCP 드라이버는 Hyperdrive 같은 중계가 필요.
+- 커스텀 도메인은 DNS가 Cloudflare 에 있어야 한다. 다른 곳에 있으면 Cloudflare Pages 를 CNAME으로 붙인다.
+-->
+
+---
+
+### 무료 DB 비교
+
+| 서비스 | 정체 | 무료 한도 | 유휴 시 |
+|---|---|---|---|
+| [Turso](https://turso.tech/pricing) | SQLite(libSQL), HTTP 접속 | DB 100개, 5GB, 월 5억 행 읽기 | 영향 없음 |
+| [Neon](https://neon.com/docs/introduction/plans) | 서버리스 Postgres | 0.5GB, 월 100 CU-시간 | 5분 후 정지 |
+| [Supabase](https://supabase.com/pricing) | Postgres + REST + 인증 | 500MB, 활성 프로젝트 2개 | 7일 후 정지 |
+| [InstantDB](https://www.instantdb.com/pricing) | 실시간 동기화 DB | 1GB, API 요청 무제한 | 정지 없음 |
+| [DoltHub](https://www.dolthub.com/pricing) | 버전 관리되는 MySQL 호환 DB | 공개 무료, 비공개 100MB | 영향 없음 |
+| [Back4app BaaS](https://www.back4app.com/pricing/backend-as-a-service) | Parse + MongoDB | 월 요청 25,000, 250MB | |
+
+모두 카드 없이 시작할 수 있다
+
+<style>
+table { font-size: 20px; }
+</style>
+
+<!--
+- Turso: 월 1천만 행 쓰기. 텍스트 기록용이면 5GB는 사실상 무제한.
+- Neon: 프로젝트 100개. 2025년 Databricks 인수 후 무료 컴퓨트가 50 → 100 CU-시간으로 늘었다. 재개에 수백 ms.
+- Supabase: egress 5GB, MAU 5만. 7일간 DB 요청이 없으면 프로젝트 자동 정지 → 크론으로 주기적 쿼리를 날려 깨워야 한다. 프런트엔드에서 직접 DB를 치는 구조라 Row Level Security 설정이 사실상 필수.
+- InstantDB: 상업적 사용도 허용. 서버 측 공식 SDK는 JS, Python 뿐.
+- DoltHub: Git처럼 commit / branch / merge / diff. 비공개 초과 시 Pro $5/월(5GB). 상시 MySQL 엔드포인트(Hosted Dolt)는 무료 티어 없음.
+- Back4app BaaS: 월 25,000 요청은 하루 약 830건. 파일 1GB. 컨테이너 호스팅(Back4app Containers)과는 별개 상품.
+-->
+
+---
+
+### DB 고르기
+
+* 서버리스·무료 PaaS 위의 개인 프로젝트 → **Turso**
+    - 커넥션을 맺지 않아 콜드스타트와 궁합이 가장 좋다
+    - 로컬은 SQLite 파일, 배포는 Turso. 같은 코드가 그대로 돈다
+* Postgres 기능이 필요하고 트래픽이 꾸준하다 → **Neon**
+* 인증·스토리지·실시간까지 한 번에 → **Supabase** (7일 정지 주의)
+* 프런트엔드 주도 실시간 협업 앱 → **InstantDB**
+* 데이터의 변경 이력이 중요하다 → **Dolt / DoltHub**
+* 앱 호스팅이 함께 주는 DB는 제약이 크다
+    - Render Postgres는 30일 제한, Koyeb Postgres는 기존 사용자만
+
+<!--
+- Turso 실무 팁: libsql:// 스킴은 웹소켓. 서버리스에서는 https:// 로 바꿔 요청 단위 HTTP로 쓴다.
+  Go 에서는 CGO가 필요한 go-libsql 대신 순수 Go 인 libsql-client-go 를 쓴다(정적 바이너리, distroless 이미지).
+- 그 밖의 PaaS 내장 DB: Netlify DB(Neon 기반, 2026.4 GA, 크레딧 기반 플랜 전용), Northflank addon(상시 가동, 무료 슬롯 1개).
+-->
+
+---
+
+### 조합 예시 1
+
+```text
+til.benelog.net   Netlify DNS의 CNAME → ghs.googlehosted.com
+  → Cloud Run     도쿄 (asia-northeast1), 커스텀 도메인 매핑
+  → Turso         도쿄 (aws-ap-northeast-1)
+```
+
+* 결제 계정은 필요하지만 Cloud Run 무료 한도 안이라 실질 $0
+* 서울 + Netlify 프록시에서 도쿄 + 직접 매핑으로 옮김: 응답 347ms → 224ms (중앙값)
+    - 서울 리전은 Cloud Run 커스텀 도메인 매핑을 지원하지 않아 프록시가 필요했다
+* 배포처를 여러 번 옮기는 동안 코드는 그대로 (컨테이너 기술)
+
+<!--
+- 2026-08-22 전환. 한국에서 워밍업 1회 후 20회씩 잰 전체 응답 시간 중앙값: 서울 + Netlify 프록시 347.1ms, 도쿄 + 도메인 매핑 224.2ms(전환 직후).
+- Cloud Run 커스텀 도메인 매핑은 Preview 기능. Google도 프로덕션 사용을 권장하지 않는다.
+- Netlify 가 걸어 주던 Brotli 압축이 사라져서 앱이 직접 gzip 을 건다.
+- 서울 서비스와 Netlify 프록시(proxy/_redirects 한 줄)는 롤백 경로로 남겨 둠.
+- 거쳐 간 배포처: Back4app(URL 만료로 배포 삭제), Northflank(카드 필요), Netlify Functions(Go 런타임 2027.7 종료) → Cloud Run 서울 → Cloud Run 도쿄.
+-->
+
+---
+
+### 조합 예시 2
+
+```text
+chain.benelog.net       Netlify DNS의 CNAME
+  → Cloudflare Pages    _worker.js: SSR + 정적 자산
+  → DoltHub HTTP API    요청 단위 HTTP, 커넥션 없음
+```
+
+* TypeScript + HTMX로 만든 [습관 기록 앱](https://github.com/benelog/habit-chain). 앱 서버 프로세스가 없다
+* 카드 없음, 콜드스타트 없음, 유휴 정지 없음
+* 대가: Workers 런타임 안에서만 동작 (임의의 Go 바이너리는 못 올린다)
+* Workers 대신 Pages: 도메인 DNS가 Cloudflare에 없어도 CNAME으로 붙일 수 있다
+
+<!--
+- Worker 가 DoltHub SQL API 를 읽어 HTML 문자열을 돌려주고, HTMX 가 카드 하나씩 교체한다.
+- Pages advanced mode: 빌드된 _worker.js 가 모든 요청을 먼저 받고, 모르는 경로는 env.ASSETS 로 넘긴다.
+- DB 주소와 토큰은 사용자 설정에서 헤더로 받아서 배포물에 비밀값이 없다.
+- 호출당 CPU 10ms 제약이 있지만 DoltHub 응답을 기다리는 시간은 CPU 시간이 아니다.
+-->
+
+---
+
+## Q&A

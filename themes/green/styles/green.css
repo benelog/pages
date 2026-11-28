@@ -44,6 +44,7 @@
   font-size: 26px;
   line-height: 1.55;
   letter-spacing: -0.01em;
+  word-break: keep-all;          /* 한국어는 어절 단위로 줄바꿈 */
   padding: 64px 84px 72px;
 }
 
@@ -237,7 +238,23 @@
   color: var(--ink-soft);
   font-family: 'Noto Serif KR', serif;
   font-style: italic;
+  font-size: 0.85em;
+  line-height: 1.65;
   border-radius: 0 6px 6px 0;
+}
+.slidev-layout :is(ul, ol, p) + blockquote { margin-top: 1em; }
+.slidev-layout blockquote > p:last-child { margin-bottom: 0; }
+/* Attribution: in a blockquote with more than one paragraph, the last one is the
+   source line (who said it, where). Sans, upright, small, muted.
+     > 인용문
+     >
+     > 말한 사람, [출처](url) (날짜) */
+.slidev-layout blockquote > p:last-child:not(:first-child) {
+  margin-top: 0.7em;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-style: normal;
+  font-size: 0.7em;
+  color: var(--ink-mute);
 }
 .slidev-layout hr {
   border: 0;
@@ -274,6 +291,120 @@
   max-width: 100%;
   margin: 0.6em auto;
   border-radius: 3px;
+}
+/* Caption: a paragraph right after an image-only paragraph.
+     ![](./photo.jpg)
+
+     사진 설명 (이미지 출처: ...) */
+.slidev-layout p:has(> img:only-child) + p {
+  margin-top: -0.2em;
+  font-size: 0.6em;
+  color: var(--ink-mute);
+  text-align: center;
+}
+
+/* ── Built-in two-column layouts ──────────────────────────────────────── */
+
+.slidev-layout.two-cols-header,
+.slidev-layout.two-columns {
+  column-gap: 2rem;
+}
+
+/* ── Slide classes: opt in with per-slide frontmatter `class: <name>` ──── */
+
+/* class: quote-columns — top-level blockquotes sit side by side;
+   everything else (title, lists) spans the full row. */
+.slidev-layout.quote-columns {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.5rem;
+  align-content: start;
+}
+.slidev-layout.quote-columns > :not(blockquote) { grid-column: 1 / -1; }
+.slidev-layout.quote-columns > blockquote {
+  margin: 0.2em 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* class: timeline — the top-level list becomes a horizontal timeline.
+   One item per point: `* **연도** 이름 *설명*` */
+.slidev-layout.timeline > ul {
+  position: relative;
+  display: flex;
+  margin-top: 2.5rem;
+  padding: 0;
+  list-style: none;
+}
+.slidev-layout.timeline > ul::before {
+  content: '';
+  position: absolute;
+  top: 7px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: var(--rule-strong);
+}
+.slidev-layout.timeline > ul > li {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  margin: 0;
+  text-align: center;
+  font-size: 0.95em;
+  font-weight: 700;
+  color: var(--ink);
+}
+.slidev-layout.timeline > ul > li::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-bottom: 0.5rem;
+}
+.slidev-layout.timeline > ul > li > strong {
+  font-size: 0.79em;
+  color: var(--accent-deep);
+}
+.slidev-layout.timeline > ul > li > em {
+  font-size: 0.63em;
+  font-style: normal;
+  font-weight: 400;
+  color: var(--ink-mute);
+}
+
+/* class: cover-grid — the top-level list becomes a row of cover cards
+   (one column per item). One item per card: `* [![](표지)](링크) **제목**`
+   Cover height can be changed per slide with `--cover-height`. */
+.slidev-layout.cover-grid > ul {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 2rem;
+  margin-top: 1rem;
+  padding: 0;
+  list-style: none;
+}
+.slidev-layout.cover-grid > ul > li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0;
+  text-align: center;
+}
+.slidev-layout.cover-grid > ul > li a { border-bottom: none; }
+.slidev-layout.cover-grid > ul > li img {
+  height: var(--cover-height, 280px);
+  margin: 0 0 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.slidev-layout.cover-grid > ul > li > strong {
+  font-size: 1.05em;
+  line-height: 1.4;
 }
 
 /* ── Pagination (rendered by global-bottom.vue) ───────────────────────── */
