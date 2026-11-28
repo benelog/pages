@@ -377,12 +377,24 @@ layout: two-cols-header
 
 ::left::
 
-* **목적**: tech.benelog.net 글을 바탕으로 만든 짧은 해설 영상
-* **구성**
-    - 영어 내레이션, 2~3분 길이
-    - 영상 7개 (2026.11 기준)
+* **목적**: tech.benelog.net 글을 2~3분짜리 영어 해설 영상으로 (7개, 2026.11 기준)
+* **기술 스택**
+    - Claude Code skill: 대본 → 내레이션 → 슬라이드 → 업로드
+    - MoneyPrinterTurbo (영상 합성)
+    - Kokoro TTS, faster-whisper (자막 타이밍)
+    - Pillow (코드 슬라이드)
+* **인프라**: 내 PC (렌더링), Claude in Chrome (업로드)
 
 [youtube.com/@tech-benelog-net](https://www.youtube.com/@tech-benelog-net)
+
+<!--
+- 제작 도구: ~/command/tech-note (MoneyPrinterTurbo 를 git submodule 로).
+- 목소리는 Kokoro am_michael. Kokoro 가 단어 타이밍을 주지 않아 faster-whisper(small.en) 단어 타임스탬프로 자막을 맞춘다.
+- Kokoro 는 소리가 작아서(-28 LUFS) loudnorm 으로 -16 LUFS 목표로 키운다.
+- Pexels 키나 LLM 키 없이: 배경 영상 대신 글의 코드를 그린 슬라이드를 내레이션 타이밍에 맞춰 넣는다.
+- 배경 음악은 넣지 않는다.
+-->
+
 
 ::right::
 
@@ -490,6 +502,33 @@ img { height: 480px; display: block; margin: 0 auto; }
 
 ---
 
+### 개발 블로그 최근 글
+
+[blog.benelog.net](https://blog.benelog.net/)에 2026년 8~9월에 새 글 12편
+
+* 새 글
+    - [Java에서 외부 프로세스를 실행하기: JDK 25와 Linux 6.x 기준](https://blog.benelog.net/java-external-process)
+    - [VO vs DTO: 정의와 용어 혼용의 역사](https://blog.benelog.net/vo-vs-dto)
+    - [GitHub Actions의 실행 구조와 워크플로 튜닝 기법](https://blog.benelog.net/github-actions-tuning)
+    - [Java 문자열 더하기 연산의 최적화](https://blog.benelog.net/java-string-concat)
+    - [Cloud Run과 Turso로 개인 앱 배포하기](https://blog.benelog.net/cloud-run-turso-app)
+    - [Claude Code에서 작업 중에 보낸 프롬프트가 전달되는 시점](https://blog.benelog.net/claude-code-steering)
+* 옛 글 최신화
+    - [Java auto boxing의 컴파일 방식과 Integer 캐시](https://blog.benelog.net/java-auto-boxing) (2009년 글을 JDK 25 기준으로)
+    - [스레드 안전성의 문서화와 검증](https://blog.benelog.net/thread-safety-annotations) (2012년 글을 2026년 기준으로)
+* 일부는 영어로 옮겨 tech.benelog.net에도 올림
+
+<style>
+.slidev-layout { font-size: 22px; }
+</style>
+
+<!--
+2026-08~09 새 글 12편: Spring Retry, 부동소수점(IEEE 754), one-ftpserver, Claude Code 프롬프트 전달 시점, Cloud Run과 Turso, DoltHub 앱, Call by value vs Call by reference, Java 문자열 더하기, GitHub Actions 실행 구조, GitHub Actions 튜닝 사례, VO vs DTO, Java 외부 프로세스.
+글마다 사실 확인 기록을 저장소의 fact-checks/ 에 남긴다.
+-->
+
+---
+
 ### 책 집필
 
 책 『[AI 에이전트와 스프링 배치를 활용한 배치 엔지니어링](https://wikibook.co.kr/spring-batch-with-ai/)』 (위키북스, 2026.11.12)
@@ -504,6 +543,30 @@ img { height: 360px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); }
 도서 정보: https://wikibook.co.kr/spring-batch-with-ai/ (ISBN 9791158397111)
 YES24: https://www.yes24.com/product/goods/199971666
 -->
+
+---
+layout: two-cols-header
+---
+
+### 연작 추리 단편 『포스트모템』
+
+::left::
+
+* **내용**: IT 회사의 장애를 둘러싼 연작 추리 단편 17화 (2026.9~11)
+    - 1부 소설, 2부는 화마다 개념·교훈·실제 회사의 사고 사례를 푼 해설
+    - 부록: 각 화의 소재가 된 장애 대응 문서와 국내 사례
+* **삽화**: AI 이미지 생성으로 표지와 각 화 18장. 프롬프트와 검수 기록도 저장소에
+* **인프라**: GitHub Pages (Jekyll)
+
+[benelog.github.io/postmortem](https://benelog.github.io/postmortem/) · [GitHub](https://github.com/benelog/postmortem)
+
+::right::
+
+![](./case-postmortem.jpg)
+
+<style>
+img { max-height: 430px; }
+</style>
 
 ---
 
