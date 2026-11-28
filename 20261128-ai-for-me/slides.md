@@ -6,11 +6,6 @@ title: 나를 위한 AI
 # 나의, 나를 아는, 나를 위한 AI
 
 ---
-
-## 강의 개요
-
-
----
 class: cover-grid
 ---
 
@@ -19,9 +14,11 @@ class: cover-grid
 ---
 
 * 최근 AI 에이전트의 변화
-* AI로 한 일 : 글쓰기 
-* AI로 한 일 : 앱 개발
-* 미래를 위해 무엇을 해야 할까?
+* AI로 한 일 : 개인 기록 정리 
+* AI로 한 일 : 글쓰기
+* AI로 한 일 : 프로그램 개발
+* 종합 소감
+* 무료 인프라
 
 ---
 
@@ -164,7 +161,7 @@ CAD 도입 전 General Motors의 기술자들 (이미지 출처: ArchDaily)
 ![](./d2-approval-stamps.png)
 
 * AI가 모든 작업을 해 줘도, 그 결과물을 세상에 내보내는 **결정은 사람이 내린다**
-* 그 영향에 대한 책임은 AI에게 지시하고 **최종 승인한 사람**에게 돌아간다
+* 그 영향의 책임은 AI에게 지시하고 **최종 승인한 사람**에게 돌아간다
 * 책임이 큰 일일수록 사람이 직접 살펴볼 가치가 커진다
 
 <style>
@@ -172,7 +169,7 @@ img { height: 200px; margin: 0.5rem 0 1.2rem; }
 </style>
 
 <!--
-글에서의 예: 수억 원의 돈을 처리하는 배치 잡에서 AI가 만든 코드가 완벽하다고 가정하고 배포하는 행위는 기댓값이 크게 마이너스인 도박.
+글에 나온 예: 수억 원의 돈을 처리하는 배치 잡에서 AI가 만든 코드가 완벽하다고 가정하고 배포하는 행위는 기댓값이 크게 마이너스인 도박.
 Anthropic 팀은 풀 리퀘스트 위험도를 세 단계로 나눠 사람 승인 인원을 달리하고, 에이전트의 승인은 사람의 승인으로 인정하지 않는다.
 -->
 
@@ -181,9 +178,9 @@ Anthropic 팀은 풀 리퀘스트 위험도를 세 단계로 나눠 사람 승�
 ### 사람이 더 잘하는 일
 
 * **소통과 공감**
-    - AI는 사람이 정한 방향을 증폭한다. 실행이 빨라질수록 방향을 맞추는 소통이 병목이 된다
+    - AI는 사람이 정한 방향대로 빠르게 실행한다. 실행이 빨라질수록 방향을 맞추는 소통이 병목이 된다
 * **AI가 모르는 정보 끌어내기**
-    - 조직의 암묵적인 전제, 이해관계자 사이의 온도 차, 사람을 만나 떠오르는 영감
+    - 조직의 암묵적인 전제, 이해관계자마다 다른 우선순위와 기대 수준, 사람을 만나 떠오르는 영감
 * **높은 기준과 조합**
     - 보편적인 수준보다 높은 기준을 제시하고, 여러 관점의 기준을 목적에 맞게 골라 결정한다
 * **사람의 역할을 정하는 결정**도 사람의 일
@@ -218,9 +215,6 @@ https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what
 ---
 
 ## AI와 함께 기록 정리
-
-----
-
 
 ---
 layout: two-cols-header
@@ -295,7 +289,7 @@ layout: two-cols-header
 
 ::left::
 
-* **목적**: 주로 여가 활동에 대한 일기
+* **목적**: 주로 여가 활동을 적은 일기
 * **개편** (2026.9)
     - PC통신 스타일의 텍스트 메뉴로 글 탐색
     - 글 끝 구분선과 줄 단위로 나타나는 표시 효과
@@ -441,7 +435,7 @@ img { height: 480px; display: block; margin: 0 auto; }
 원본 다이어그램: ./hermes-modal-flow.drawio
 - gateway 컨테이너: max_containers=1, scaledown_window=600초, min_containers 미지정. 첫 메시지는 cold start로 몇 초~십수 초 늦을 수 있다.
 - Volume 5개: hermes-home, hermes-workspace, qmd-cache, qmd-config, book-rank (그림에는 둘만).
-- cron_tick 은 Hermes cron 이 돌 시각에 gateway 를 깨워 두는 Modal Cron. Hermes cron 자체는 gateway 안에서 돈다.
+- cron_tick 은 Hermes cron 실행 시각에 gateway 컨테이너를 미리 띄우는 Modal Cron. Hermes cron 자체는 gateway 컨테이너 안에서 실행된다.
 - runtime 에서 만들어진 skill 은 agent:end 훅이 commit_skills 함수를 불러 이 저장소에 push.
 - book_rank_page: 날짜별 순위 표 웹 페이지(Modal fastapi_endpoint).
 -->
@@ -876,7 +870,7 @@ class: cover-grid
 
 AI로 만든 개인 앱을 무료로 운영하라면
 
-* **정적 페이지 서빙** : 고정된 컨텐츠만 공유한다면 이 것만 있어도 됨.
+* **정적 페이지 서빙** : 고정된 콘텐츠만 공유한다면 이것만 있어도 됨.
     * GitHub Pages
     * Surge.sh
     * Netlify
@@ -888,7 +882,7 @@ AI로 만든 개인 앱을 무료로 운영하라면
 ### 앱 서버를 고르는 기준
 
 * **카드 등록**: 무료 한도만 써도 결제 수단을 요구하는 곳이 많다
-* **상시 가동**: 유휴 시 잠드는 곳은 다음 요청이 30초~1분을 기다린다
+* **상시 가동**: 요청이 없을 때 인스턴스를 정지하는 곳은, 다음 요청이 재시작을 30초~1분 기다린다
 * **리전**: 한국과 가까운 리전을 무료로 쓸 수 있는가
 * **도메인**: 무료 플랜에서 내 도메인을 붙일 수 있는가
 
@@ -898,8 +892,8 @@ AI로 만든 개인 앱을 무료로 운영하라면
 
 | 서비스 | 무료 한도 | 주의할 점 |
 |---|---|---|
-| [Cloudflare Workers](https://developers.cloudflare.com/workers/platform/pricing/) | 하루 요청 10만, 호출당 CPU 10ms | V8 런타임 전용. 잠들지 않음 |
-| [Render](https://render.com/docs/free) | 512MB RAM, 0.1 CPU, 월 750시간 | 15분 유휴 후 정지, 깨는 데 30초~1분 |
+| [Cloudflare Workers](https://developers.cloudflare.com/workers/platform/pricing/) | 하루 요청 10만, 호출당 CPU 10ms | V8 런타임 전용. 유휴 정지 없음 |
+| [Render](https://render.com/docs/free) | 512MB RAM, 0.1 CPU, 월 750시간 | 15분 유휴 후 정지, 재시작에 30초~1분 |
 | [Hugging Face Spaces](https://huggingface.co/pricing) | 2 vCPU, 16GB RAM | 공개 Space만. 유휴 시 정지 |
 | [Back4app Containers](https://www.back4app.com/pricing/container-as-a-service) | 컨테이너 1개, 256MB RAM | 임시 URL이 만료되면 배포가 삭제됨 |
 | [Vercel](https://vercel.com/pricing) Hobby | 함수 호출 월 100만, 전송 월 100GB | 비상업 용도. 프런트엔드 특화 |
@@ -927,7 +921,7 @@ table { font-size: 21px; }
 | [Azure Container Apps](https://azure.microsoft.com/pricing/details/container-apps/) | 요청 200만, 180,000 vCPU-초 | scale-to-zero. Cloud Run과 비슷 |
 | [AWS Lambda](https://aws.amazon.com/lambda/pricing/) | 요청 100만, 400,000 GB-초 | Lambda 런타임 인터페이스 구현 필요 |
 | [Oracle Cloud](https://www.oracle.com/cloud/free/) | ARM 4 OCPU, 24GB RAM | VM. Coolify·Dokploy를 올리면 무료 PaaS |
-| [Northflank](https://northflank.com/pricing) | 서비스 2개, 잡 2개, addon 1개 | 잠들지 않음. 무료 리전은 미국·유럽뿐 |
+| [Northflank](https://northflank.com/pricing) | 서비스 2개, 잡 2개, addon 1개 | 유휴 정지 없음. 무료 리전은 미국·유럽뿐 |
 
 <style>
 table { font-size: 21px; }
@@ -946,9 +940,9 @@ table { font-size: 21px; }
 
 * 카드 없이 상시 가동 → **Cloudflare Workers**
     - V8 런타임과 호출당 CPU 10ms 제약 안에서
-* 카드 없이, 잠들어도 괜찮다 → **Render**, **Hugging Face Spaces**
+* 카드 없이, 유휴 정지 후 첫 응답이 30초~1분 늦어도 괜찮다 → **Render**, **Hugging Face Spaces**
 * 결제 계정이 있고 응답 속도가 중요하다 → **Google Cloud Run** 도쿄 리전
-* 넉넉한 사양에 콜드스타트 없이 → **Oracle Cloud** VM + Coolify / Dokploy
+* ARM 4코어·24GB RAM을 상시 켜 두고 싶다 → **Oracle Cloud** VM + Coolify / Dokploy
 * 정적 사이트, 도메인, DNS → **Netlify**
 
 <!--
@@ -961,7 +955,7 @@ Go 서버라면 Netlify Functions 는 피할 것.
 ### Cloudflare Workers
 
 * 무료: 하루 요청 10만, 호출당 CPU 10ms, 카드 불필요
-    - CPU 시간 기준이라 외부 API 응답을 기다리는 시간은 세지 않는다
+    - CPU가 실제로 계산한 시간만 10ms 한도에 포함. 외부 API 응답을 기다리는 시간은 빠진다
     - 정적 자산 요청은 무제한 무료
 * 제약: 번들 3MB(gzip), 메모리 128MB, 파일 시스템 없음
 
@@ -992,9 +986,9 @@ table { font-size: 20px; }
 </style>
 
 <!--
-- Turso: 월 1천만 행 쓰기. 텍스트 기록용이면 5GB는 사실상 무제한.
+- Turso: 월 1천만 행 쓰기. 텍스트 기록용이면 5GB는 글 1건을 10KB로 잡아도 50만 건.
 - Neon: 프로젝트 100개. 2025년 Databricks 인수 후 무료 컴퓨트가 50 → 100 CU-시간으로 늘었다. 재개에 수백 ms.
-- Supabase: egress 5GB, MAU 5만. 7일간 DB 요청이 없으면 프로젝트 자동 정지 → 크론으로 주기적 쿼리를 날려 깨워야 한다. 프런트엔드에서 직접 DB를 치는 구조라 Row Level Security 설정이 사실상 필수.
+- Supabase: egress 5GB, MAU 5만. 7일간 DB 요청이 없으면 프로젝트 자동 정지 → 정지를 막으려면 7일 안에 한 번씩 크론으로 쿼리를 보내야 한다. 브라우저가 DB API를 직접 호출하는 구조라 Row Level Security를 설정하지 않으면 공개된 키로 누구나 테이블을 읽고 쓸 수 있다.
 - InstantDB: 상업적 사용도 허용. 서버 측 공식 SDK는 JS, Python 뿐.
 - DoltHub: Git처럼 commit / branch / merge / diff. 비공개 초과 시 Pro $5/월(5GB). 상시 MySQL 엔드포인트(Hosted Dolt)는 무료 티어 없음.
 - Back4app BaaS: 월 25,000 요청은 하루 약 830건. 파일 1GB. 컨테이너 호스팅(Back4app Containers)과는 별개 상품.
@@ -1005,11 +999,11 @@ table { font-size: 20px; }
 ### DB 고르기
 
 * 서버리스·무료 PaaS 위의 개인 프로젝트 → **Turso**
-    - 커넥션을 맺지 않아 콜드스타트와 궁합이 가장 좋다
-    - 로컬은 SQLite 파일, 배포는 Turso. 같은 코드가 그대로 돈다
-* Postgres 기능이 필요하고 트래픽이 꾸준하다 → **Neon**
+    - 요청마다 HTTP로 접속해서, 인스턴스가 새로 뜰 때 DB 커넥션을 맺느라 기다리는 시간이 없다
+    - 로컬은 SQLite 파일, 배포는 Turso. 접속 URL만 바꾸면 같은 코드로 실행된다
+* Postgres 기능이 필요하고, 요청 간격이 5분(유휴 정지 기준)보다 짧다 → **Neon**
 * 인증·스토리지·실시간까지 한 번에 → **Supabase** (7일 정지 주의)
-* 프런트엔드 주도 실시간 협업 앱 → **InstantDB**
+* 브라우저끼리 데이터를 실시간으로 동기화하는 협업 앱 → **InstantDB**
 * 데이터의 변경 이력이 중요하다 → **Dolt / DoltHub**
 * 앱 호스팅이 함께 주는 DB는 제약이 크다
     - Render Postgres는 30일 제한, Koyeb Postgres는 기존 사용자만
@@ -1038,7 +1032,7 @@ til.benelog.net   Netlify DNS의 CNAME → ghs.googlehosted.com
 <!--
 - 2026-08-22 전환. 한국에서 워밍업 1회 후 20회씩 잰 전체 응답 시간 중앙값: 서울 + Netlify 프록시 347.1ms, 도쿄 + 도메인 매핑 224.2ms(전환 직후).
 - Cloud Run 커스텀 도메인 매핑은 Preview 기능. Google도 프로덕션 사용을 권장하지 않는다.
-- Netlify 가 걸어 주던 Brotli 압축이 사라져서 앱이 직접 gzip 을 건다.
+- Netlify 프록시가 응답에 적용하던 Brotli 압축이 없어져서 앱이 직접 gzip 으로 압축한다.
 - 서울 서비스와 Netlify 프록시(proxy/_redirects 한 줄)는 롤백 경로로 남겨 둠.
 - 거쳐 간 배포처: Back4app(URL 만료로 배포 삭제), Northflank(카드 필요), Netlify Functions(Go 런타임 2027.7 종료) → Cloud Run 서울 → Cloud Run 도쿄.
 -->
@@ -1060,9 +1054,9 @@ chain.benelog.net       Netlify DNS의 CNAME
 
 <!--
 - Worker 가 DoltHub SQL API 를 읽어 HTML 문자열을 돌려주고, HTMX 가 카드 하나씩 교체한다.
-- Pages advanced mode: 빌드된 _worker.js 가 모든 요청을 먼저 받고, 모르는 경로는 env.ASSETS 로 넘긴다.
+- Pages advanced mode: 빌드된 _worker.js 가 모든 요청을 먼저 받고, 처리하지 않는 경로는 env.ASSETS 로 넘긴다.
 - DB 주소와 토큰은 사용자 설정에서 헤더로 받아서 배포물에 비밀값이 없다.
-- 호출당 CPU 10ms 제약이 있지만 DoltHub 응답을 기다리는 시간은 CPU 시간이 아니다.
+- 호출당 CPU 10ms 제약이 있지만 DoltHub 응답을 기다리는 시간은 CPU 시간에 포함되지 않는다.
 -->
 
 ---
