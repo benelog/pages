@@ -171,35 +171,6 @@ Anthropic 팀은 풀 리퀘스트 위험도를 세 단계로 나눠 사람 승�
 
 ---
 
-### 사람이 더 잘하는 일
-
-* **소통과 공감**
-    - AI는 사람이 정한 방향대로 빠르게 실행한다. 실행이 빨라질수록 방향을 맞추는 소통이 병목이 된다
-* **AI가 모르는 정보 끌어내기**
-    - 조직의 암묵적인 전제, 이해관계자마다 다른 우선순위와 기대 수준, 사람을 만나 떠오르는 영감
-* **높은 기준과 조합**
-    - 보편적인 수준보다 높은 기준을 제시하고, 여러 관점의 기준을 목적에 맞게 골라 결정한다
-* **사람의 역할을 정하는 결정**도 사람의 일
-
----
-
-### 직무 체계의 변화
-
-* AI로 특정 기술 스택의 진입 장벽이 낮아짐
-    - 특정 스택이나 레이어를 다룬다는 사실만으로는 차별화된 전문성으로 인정받기 어려움
-* ‘백엔드/프런트엔드’ 구분 대신 ‘프로덕트 엔지니어’로 역할이 통합되는 흐름
-    - 스스로 할 일을 찾아 만드는 프로덕트 엔지니어를 채용하는 스타트업 (WorkOS, Linear)
-    - 스타트업이 프런트엔드와 백엔드 개발자를 따로 뽑는 미래는 예상하기 어렵다는 전망
-    - 출처: [The Pragmatic Engineer (2026.1)](https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what)
-
-<!--
-출처: Gergely Orosz, "When AI writes almost all code, what happens to software engineering?", The Pragmatic Engineer, 2026년 1월 6일.
-https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what
-첫 항목은 D2 글 'AI 시대의 개발자를 꿈꾸는 학생 개발자에게'의 'AI 시대에도 백엔드 개발자 직군이 유지될까요?' 답변을 바탕으로 함.
--->
-
----
-
 ### 대기업이 AI 시대에 불리한 점
 
 * **엄격한 보안 요건**
@@ -740,7 +711,6 @@ layout: two-cols-header
     - Go, Fyne
     - OCR: PDF Refinery, Tesseract, Codex·Claude CLI
 * **인프라**
-    - 서버 없음 (내 PC에 설치)
     - GitHub Actions (CI)
 
 [GitHub](https://github.com/benelog/pdf-bindery)
@@ -862,8 +832,7 @@ layout: two-cols-header
 
 ### 느낀 점
 * 만드는 재미가 있다.
-    * 책임 없는 쾌락
-    * 코드는 잘 안 본다.
+    * 회사 일에 비하면 책임 없는 쾌락
 * AI의 초안과 만족하고 배포할 수 있는 수준의 차이는 크다.
     * 많은 버그 갯수 :https://github.com/benelog/spider-sense/issues?q=is%3Aissue+state%3Aclosed
 * 내가 만들고 나도 안 쓰는 도구도 많아진다.
