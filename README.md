@@ -8,7 +8,7 @@
 
 | 날짜 | 제목 | 종류 | 소스 | 보기 |
 |------|------|------|------|------|
-| 2026-11-28 | 나를 위한 AI | 발표 자료 (강의) | [`20261128-ai-for-me/slides.md`](20261128-ai-for-me/slides.md) | [HTML](https://pages.benelog.net/20261128-ai-for-me/) · [PDF](https://pages.benelog.net/20261128-ai-for-me/slides.pdf) |
+| 2026-11-28 | AI 에이전트로 되살리고, 발행하고, 만들기 | 발표 자료 (강의) | [`20261128-ai-agent-revive-publish-build/slides.md`](20261128-ai-agent-revive-publish-build/slides.md) | [HTML](https://pages.benelog.net/20261128-ai-agent-revive-publish-build/) · [PDF](https://pages.benelog.net/20261128-ai-agent-revive-publish-build/slides.pdf) |
 | 2026-10-18 | 미투데이와 페이스북으로 본 정상혁 | 분석 (Claude Code가 미투데이 글 1,210개와 페이스북 공개 글 1,730개를 읽고 씀) | [`20261018-social-media-analysis/`](20261018-social-media-analysis/) | [HTML](https://pages.benelog.net/20261018-social-media-analysis/) |
 | 2026-04-26 | AI agent에게 개인적인 일 시키기 | 발표 자료 (대학 동창 모임) | [`20260426-ai-gent/slides.md`](20260426-ai-gent/slides.md) | [HTML](https://pages.benelog.net/20260426-ai-gent/) · [PDF](https://pages.benelog.net/20260426-ai-gent/slides.pdf) |
 | 2014-07-05 | 파워포인트 떠나기 | 발표 자료 (개인 연구 자료) | [`20140705-goodbye-powerpoint/slides.md`](20140705-goodbye-powerpoint/slides.md) | [HTML](https://pages.benelog.net/20140705-goodbye-powerpoint/) · [PDF](https://pages.benelog.net/20140705-goodbye-powerpoint/slides.pdf) |
@@ -19,7 +19,7 @@
   같은 [Slidev](https://sli.dev/) 마크다운이고, 테마 `themes/green/` 도 그 저장소에서 복사했다.
   `originals/20140705-goodbye-powerpoint/` 는 Slidev 로 옮기기 전의 reveal.js 원본과 그 발표가 설명하는
   빌드 스크립트(`build.gradle`, `start-py.sh` 등)다. 숫자로 시작하지 않아 빌드 대상에서 빠진다.
-- `20261128-ai-for-me/` 는 단독 Slidev 저장소로 만들던 것을 옮겨 왔다. 그쪽에서 `themes/green/` 에 더한
+- `20261128-ai-agent-revive-publish-build/` 는 단독 Slidev 저장소로 만들던 것을 옮겨 왔다. 그쪽에서 `themes/green/` 에 더한
   인용 출처·이미지 캡션 스타일, 슬라이드 클래스(`quote-columns`, `timeline`, `cover-grid`),
   한국어 줄바꿈(`word-break: keep-all`)을 이 저장소의 테마에도 반영했다.
 - `20070428-wedding/` 은 Dropbox `public-archive/wedding` 에서 옮겨 왔다.

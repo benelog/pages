@@ -1,18 +1,21 @@
 ---
 theme: ../themes/green
-title: 나를 위한 AI
+title: AI 에이전트로 되살리고, 발행하고, 만들기
 ---
 
-# 나의, 나를 아는, 나를 위한 AI
+# AI 에이전트로 되살리고, 발행하고, 만들기
 
 ---
 
 ## 오늘 나눌 이야기
 
 * 최근 AI 에이전트의 변화
-* AI로 한 일 : 개인 기록 정리 
-* AI로 한 일 : 글쓰기
-* AI로 한 일 : 프로그램 개발
+* 옛 기록 되살리기
+* 글과 영상 발행하기
+* 나를 아는 AI 비서
+* 나를 위한 프로그램 만들기
+* 동창 모임을 위한 서비스 만들기
+* 개발자를 위한 오픈 소스 만들기
 * 종합 소감
 * 무료 인프라
 
@@ -213,7 +216,7 @@ https://www.contextstudios.ai/blog/the-ai-productivity-gap-two-kinds-of-users-ar
 
 ---
 
-## AI와 함께 기록 정리
+## 옛 기록 되살리기
 
 ---
 layout: two-cols-header
@@ -281,6 +284,10 @@ layout: two-cols-header
 ![](./case-pages.png)
 
 ---
+
+## 글과 영상 발행하기
+
+---
 layout: two-cols-header
 ---
 
@@ -344,6 +351,44 @@ layout: two-cols-header
 ![](./case-blog.png)
 
 ---
+
+### 회사 블로그 기고
+
+-  [AI 시대의 개발자를 꿈꾸는 학생 개발자에게](https://d2.naver.com/helloworld/1975819) (네이버 D2, 2026.10.27)
+    - 15만회 이상 조회 
+    - [조선일보 보도](https://www.chosun.com/economy/tech_it/2026/10/29/6C27HIX54ZC6BNHUYVQN3E2SS4/) (2026.10.29)
+
+> 29일 네이버 기술 블로그 D2에 따르면, 정상혁 네이버 기술 조직 리더는 지난 27일 ‘AI 시대의 개발자를 꿈꾸는 학생 개발자에게’라는 글을 공개했다. 2018년 쓴 ‘백엔드 개발자를 꿈꾸는 학생 개발자에게’의 후속편이다. 정 리더는 옛 글만 접한 학생들에게 현재 상황에 맞지 않는 정보를 줄 수 있다는 우려에 지난해 말 학생들의 질문을 받아 새 글을 썼다고 설명했다.
+
+
+---
+
+### 개발 블로그 최근 글
+
+[blog.benelog.net](https://blog.benelog.net/)에 2026년 8~9월에 새 글 12편
+
+* 새 글
+    - [Java에서 외부 프로세스를 실행하기: JDK 25와 Linux 6.x 기준](https://blog.benelog.net/java-external-process)
+    - [VO vs DTO: 정의와 용어 혼용의 역사](https://blog.benelog.net/vo-vs-dto)
+    - [GitHub Actions의 실행 구조와 워크플로 튜닝 기법](https://blog.benelog.net/github-actions-tuning)
+    - [Java 문자열 더하기 연산의 최적화](https://blog.benelog.net/java-string-concat)
+    - [Cloud Run과 Turso로 개인 앱 배포하기](https://blog.benelog.net/cloud-run-turso-app)
+    - [Claude Code에서 작업 중에 보낸 프롬프트가 전달되는 시점](https://blog.benelog.net/claude-code-steering)
+* 옛 글 최신화
+    - [Java auto boxing의 컴파일 방식과 Integer 캐시](https://blog.benelog.net/java-auto-boxing) (2009년 글을 JDK 25 기준으로)
+    - [스레드 안전성의 문서화와 검증](https://blog.benelog.net/thread-safety-annotations) (2012년 글을 2026년 기준으로)
+* 일부는 영어로 옮겨 tech.benelog.net에도 올림
+
+<style>
+.slidev-layout { font-size: 22px; }
+</style>
+
+<!--
+2026-08~09 새 글 12편: Spring Retry, 부동소수점(IEEE 754), one-ftpserver, Claude Code 프롬프트 전달 시점, Cloud Run과 Turso, DoltHub 앱, Call by value vs Call by reference, Java 문자열 더하기, GitHub Actions 실행 구조, GitHub Actions 튜닝 사례, VO vs DTO, Java 외부 프로세스.
+글마다 사실 확인 기록을 저장소의 fact-checks/ 에 남긴다.
+-->
+
+---
 layout: two-cols-header
 ---
 
@@ -392,6 +437,120 @@ layout: two-cols-header
 ::right::
 
 ![](./case-youtube.png)
+
+---
+
+### 책 집필
+
+책 『[AI 에이전트와 스프링 배치를 활용한 배치 엔지니어링](https://wikibook.co.kr/spring-batch-with-ai/)』 (위키북스, 2026.11.12)
+
+[![](./spring-batch-with-ai.jpg)](https://wikibook.co.kr/spring-batch-with-ai/)
+
+<style>
+img { height: 360px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); }
+</style>
+
+<!--
+도서 정보: https://wikibook.co.kr/spring-batch-with-ai/ (ISBN 9791158397111)
+YES24: https://www.yes24.com/product/goods/199971666
+-->
+
+---
+layout: two-cols-header
+---
+
+### 연작 추리 단편 『포스트모템』
+
+::left::
+
+* **내용**: IT 회사의 장애를 둘러싼 연작 추리 단편 17화 (2026.9~11)
+    - 1부 소설, 2부는 화마다 개념·교훈·실제 회사의 사고 사례를 푼 해설
+    - 부록: 각 화의 소재가 된 장애 대응 문서와 국내 사례
+* **삽화**: AI 이미지 생성으로 표지와 각 화 18장. 프롬프트와 검수 기록도 저장소에
+* **인프라**: GitHub Pages (Jekyll)
+
+[benelog.github.io/postmortem](https://benelog.github.io/postmortem/) · [GitHub](https://github.com/benelog/postmortem)
+
+::right::
+
+![](./case-postmortem.jpg)
+
+<style>
+img { max-height: 430px; }
+</style>
+
+---
+layout: two-cols-header
+---
+
+### 『이해하며 만드는 나만의 웹 앱』 (미완성)
+
+::left::
+
+* **내용**: 코딩을 처음 하는 사람이 AI 코딩 에이전트에게 지시해 암기 카드 앱을 만들며 화면(HTML·CSS), 로직(Go), 데이터(SQL)를 한 층씩 이해하는 책
+* **예제 앱**: Vercel + Supabase에 올려 월 0원으로 운영
+* **공개**: 원고 CC BY-NC-SA 4.0, 예제 코드 MIT. 웹·PDF·EPUB
+
+[benelog.github.io/flashcard](https://benelog.github.io/flashcard/) · [GitHub](https://github.com/benelog/flashcard)
+
+::right::
+
+![](./case-book-flashcard.png)
+
+---
+layout: two-cols-header
+---
+
+### 『애플리케이션 개발자를 위한 LLM의 원리』 (미완성)
+
+::left::
+
+* **내용**: LLM을 쓰는 시스템을 만드는 개발자를 위한 동작 원리, 오픈 모델 표준, RAG
+    - 4부 14장, 부록 3개
+    - LLM 호출 한 번의 해부에서 시작해 microGPT, 추론 서빙, 가중치 포맷, 토크나이저, 한국어 RAG까지
+* **예제**: 실행 가능한 Java 코드
+
+[benelog.github.io/llm-principles](https://benelog.github.io/llm-principles/) · [GitHub](https://github.com/benelog/llm-principles)
+
+::right::
+
+![](./case-book-llm-principles.png)
+
+---
+layout: two-cols-header
+---
+
+### 『바닥부터 다져 올리는 Spring Data JDBC』 (미완성)
+
+::left::
+
+* **내용**: JDBC 표준부터 Spring JDBC, 트랜잭션, Spring Boot, Spring Data JDBC, Spring JDBC Plus까지 한 층씩 쌓아 올리는 책 (10장)
+* **예제**: 장마다 기능을 더해 완성하는 암기 카드 앱 Flashcard
+    - 원고의 코드는 모두 빌드·테스트되는 예제 저장소에서 include
+
+[benelog.github.io/spring-jdbc-book](https://benelog.github.io/spring-jdbc-book/) · [GitHub](https://github.com/benelog/spring-jdbc-book)
+
+::right::
+
+![](./case-book-spring-jdbc-book.png)
+
+---
+
+### AI와 글 쓰기하면서 느낀 점
+* 핵심 주장, 큰 논리적 구조는 사람이 잡아야
+    * 안 그러면  
+* AI가 잘 하는 일
+    * 자료 조사
+    * 사실 확인
+    * 논리적 구조 검증
+* 여러 LLM 간의 상호 검토도 도움이 됨
+    * Claude와 Codex를 함께 사용 
+* Claude 말투를 그대로 남기지 말자
+    * [한국어 기술 글쓰기 공통 지침](https://github.com/benelog/korean-tech-writing/blob/main/skills/korean-tech-writing/SKILL.md)을 정의해서 사용
+
+---
+
+## 나를 아는 AI 비서
 
 ---
 layout: two-cols-header
@@ -480,104 +639,7 @@ img { height: 480px; display: block; margin: 0 auto; }
 
 ---
 
-## AI와 함께 글쓰기
-
----
-
-### 회사 블로그 기고
-
--  [AI 시대의 개발자를 꿈꾸는 학생 개발자에게](https://d2.naver.com/helloworld/1975819) (네이버 D2, 2026.10.27)
-    - 15만회 이상 조회 
-    - [조선일보 보도](https://www.chosun.com/economy/tech_it/2026/10/29/6C27HIX54ZC6BNHUYVQN3E2SS4/) (2026.10.29)
-
-> 29일 네이버 기술 블로그 D2에 따르면, 정상혁 네이버 기술 조직 리더는 지난 27일 ‘AI 시대의 개발자를 꿈꾸는 학생 개발자에게’라는 글을 공개했다. 2018년 쓴 ‘백엔드 개발자를 꿈꾸는 학생 개발자에게’의 후속편이다. 정 리더는 옛 글만 접한 학생들에게 현재 상황에 맞지 않는 정보를 줄 수 있다는 우려에 지난해 말 학생들의 질문을 받아 새 글을 썼다고 설명했다.
-
-
----
-
-### 개발 블로그 최근 글
-
-[blog.benelog.net](https://blog.benelog.net/)에 2026년 8~9월에 새 글 12편
-
-* 새 글
-    - [Java에서 외부 프로세스를 실행하기: JDK 25와 Linux 6.x 기준](https://blog.benelog.net/java-external-process)
-    - [VO vs DTO: 정의와 용어 혼용의 역사](https://blog.benelog.net/vo-vs-dto)
-    - [GitHub Actions의 실행 구조와 워크플로 튜닝 기법](https://blog.benelog.net/github-actions-tuning)
-    - [Java 문자열 더하기 연산의 최적화](https://blog.benelog.net/java-string-concat)
-    - [Cloud Run과 Turso로 개인 앱 배포하기](https://blog.benelog.net/cloud-run-turso-app)
-    - [Claude Code에서 작업 중에 보낸 프롬프트가 전달되는 시점](https://blog.benelog.net/claude-code-steering)
-* 옛 글 최신화
-    - [Java auto boxing의 컴파일 방식과 Integer 캐시](https://blog.benelog.net/java-auto-boxing) (2009년 글을 JDK 25 기준으로)
-    - [스레드 안전성의 문서화와 검증](https://blog.benelog.net/thread-safety-annotations) (2012년 글을 2026년 기준으로)
-* 일부는 영어로 옮겨 tech.benelog.net에도 올림
-
-<style>
-.slidev-layout { font-size: 22px; }
-</style>
-
-<!--
-2026-08~09 새 글 12편: Spring Retry, 부동소수점(IEEE 754), one-ftpserver, Claude Code 프롬프트 전달 시점, Cloud Run과 Turso, DoltHub 앱, Call by value vs Call by reference, Java 문자열 더하기, GitHub Actions 실행 구조, GitHub Actions 튜닝 사례, VO vs DTO, Java 외부 프로세스.
-글마다 사실 확인 기록을 저장소의 fact-checks/ 에 남긴다.
--->
-
----
-
-### 책 집필
-
-책 『[AI 에이전트와 스프링 배치를 활용한 배치 엔지니어링](https://wikibook.co.kr/spring-batch-with-ai/)』 (위키북스, 2026.11.12)
-
-[![](./spring-batch-with-ai.jpg)](https://wikibook.co.kr/spring-batch-with-ai/)
-
-<style>
-img { height: 360px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); }
-</style>
-
-<!--
-도서 정보: https://wikibook.co.kr/spring-batch-with-ai/ (ISBN 9791158397111)
-YES24: https://www.yes24.com/product/goods/199971666
--->
-
----
-layout: two-cols-header
----
-
-### 연작 추리 단편 『포스트모템』
-
-::left::
-
-* **내용**: IT 회사의 장애를 둘러싼 연작 추리 단편 17화 (2026.9~11)
-    - 1부 소설, 2부는 화마다 개념·교훈·실제 회사의 사고 사례를 푼 해설
-    - 부록: 각 화의 소재가 된 장애 대응 문서와 국내 사례
-* **삽화**: AI 이미지 생성으로 표지와 각 화 18장. 프롬프트와 검수 기록도 저장소에
-* **인프라**: GitHub Pages (Jekyll)
-
-[benelog.github.io/postmortem](https://benelog.github.io/postmortem/) · [GitHub](https://github.com/benelog/postmortem)
-
-::right::
-
-![](./case-postmortem.jpg)
-
-<style>
-img { max-height: 430px; }
-</style>
-
----
-
-### AI와 글 쓰기하면서 느낀 점
-* 핵심 주장, 큰 논리적 구조는 사람이 잡아야
-    * 안 그러면  
-* AI가 잘 하는 일
-    * 자료 조사
-    * 사실 확인
-    * 논리적 구조 검증
-* 여러 LLM 간의 상호 검토도 도움이 됨
-    * Claude와 Codex를 함께 사용 
-* Claude 말투를 그대로 남기지 말자
-    * [한국어 기술 글쓰기 공통 지침](https://github.com/benelog/korean-tech-writing/blob/main/skills/korean-tech-writing/SKILL.md)을 정의해서 사용
-
----
-
-## 프로그램 개발
+## 나를 위한 프로그램 만들기
 
 ---
 layout: two-cols-header
@@ -723,6 +785,32 @@ layout: two-cols-header
 layout: two-cols-header
 ---
 
+### Casual Games
+
+::left::
+
+* **목적**: 브라우저에서 바로 하는 간단한 게임 22종 (포커, 볼링, 당구, 윷놀이, 주차 등)
+* **기술 스택**
+    - HTML, CSS, JavaScript (ES 모듈, 빌드 없음)
+    - three.js (3D), cannon-es (물리)
+    - PWA (홈 화면에 설치)
+* **인프라**
+    - Netlify
+
+[casual-games.benelog.net](https://casual-games.benelog.net/) · [GitHub](https://github.com/benelog/casual-games)
+
+::right::
+
+![](./case-casual-games.png)
+
+---
+
+## 동창 모임을 위한 서비스 만들기
+
+---
+layout: two-cols-header
+---
+
 ### 1997년 신촌 캠퍼스 산책 게임
 
 ::left::
@@ -741,28 +829,6 @@ layout: two-cols-header
 ::right::
 
 ![](./case-campus-1997.jpg)
-
----
-layout: two-cols-header
----
-
-### Casual Games
-
-::left::
-
-* **목적**: 브라우저에서 바로 하는 간단한 게임 22종 (포커, 볼링, 당구, 윷놀이, 주차 등)
-* **기술 스택**
-    - HTML, CSS, JavaScript (ES 모듈, 빌드 없음)
-    - three.js (3D), cannon-es (물리)
-    - PWA (홈 화면에 설치)
-* **인프라**
-    - Netlify
-
-[casual-games.benelog.net](https://casual-games.benelog.net/) · [GitHub](https://github.com/benelog/casual-games)
-
-::right::
-
-![](./case-casual-games.png)
 
 ---
 layout: two-cols-header
@@ -814,19 +880,78 @@ layout: two-cols-header
 
 
 ---
+layout: two-cols-header
+---
 
-## 종합 소감
+### Bank Sheet
+
+::left::
+
+* **목적**: 신한은행 모임통장 입금 내역을 모임장이 아닌 사람도 엑셀로 내려받게 해 주는 데스크톱 앱
+* **기술 스택**
+    - Go, Fyne
+    - Playwright (Chrome 로그인 프로필로 은행 사이트 접속)
+    - goquery (거래 내역 파싱), excelize (xlsx 생성)
+* **배포**
+    - GitHub Releases (Linux, Windows 실행 파일)
+
+[GitHub](https://github.com/benelog/bank-sheet)
+
+::right::
+
+![](./case-bank-sheet.png)
+
+<style>
+img { max-height: 430px; display: block; margin: 0 auto; }
+</style>
 
 ---
 
-### 마무리 못한 작업
-* 책
-    * https://benelog.github.io/flashcard/
-    * https://benelog.github.io/llm-principles/
-    * https://benelog.github.io/spring-jdbc-book/
-* 개발 도구
-    * https://spider-sense.benelog.net/demo/ 
-    * https://spider-silk.benelog.net/ 
+## 개발자를 위한 오픈 소스 만들기
+
+---
+layout: two-cols-header
+---
+
+### Spider Sense (미완성)
+
+::left::
+
+* **목적**: 로컬 개발 중인 앱의 요청·SQL·오류·로그·JVM 지표를 1초 안에 브라우저로 보여 주는 관측 도구
+    - 같은 jar가 AI 코딩 에이전트용 CLI도 됨: N+1, 인덱스 없는 쿼리를 trace와 함께 순위로 알려 줌
+* **기술 스택**
+    - Java 25, OpenTelemetry (OTLP/HTTP), H2
+    - jar 하나, JVM 옵션 하나
+
+[데모](https://spider-sense.benelog.net/demo/) · [매뉴얼](https://spider-sense.benelog.net/) · [GitHub](https://github.com/benelog/spider-sense)
+
+::right::
+
+![](./case-spider-sense.png)
+
+---
+layout: two-cols-header
+---
+
+### Spider Silk (미완성)
+
+::left::
+
+* **목적**: Jakarta Servlet API 위의 얇은 웹 프레임워크
+    - 리플렉션·애너테이션 스캔·프록시 없음 → 빠른 시작, GraalVM native image 설정 불필요
+    - 핸들러는 `WebResponse handle(WebRequest request)` 하나
+* **기술 스택**: Java 25, Jetty, jte (선택: Tomcat, Undertow, Thymeleaf 등)
+* **배포**: Maven Central (1.1.0)
+
+[spider-silk.benelog.net](https://spider-silk.benelog.net/) · [GitHub](https://github.com/benelog/spider-silk)
+
+::right::
+
+![](./case-spider-silk.png)
+
+---
+
+## 종합 소감
 
 ---
 
