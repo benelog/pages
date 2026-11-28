@@ -65,7 +65,7 @@ class: quote-columns timeline
 ![](./ai-gent-flow.png)
 
 <style>
-img { height: 420px; }
+img { width: 100%; height: auto; display: block; }
 </style>
 
 <!--
@@ -207,6 +207,38 @@ https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what
     - 이미 도입한 도구의 기능 제한 (예: 휴대폰으로 에이전트 제어)
 * **기존의 조직 구조, 의사결정 체계**
     - 실행은 AI로 빨라져도, 이해관계자가 많을수록 방향을 맞추고 승인받는 데 시간이 든다
+
+---
+
+### 두 종류의 AI 사용자
+
+> Type 1 사용자는 AI 기능을 **소비**하고, Type 2 사용자는 AI 시스템을 **조합**한다. 생산성 격차는 점진적이지 않다. 절벽이다.
+>
+> Michael Kerkhoff, [The AI Productivity Gap](https://www.contextstudios.ai/blog/the-ai-productivity-gap-two-kinds-of-users-are-emerging-and-the-divide-is-unbridgeable) (2026.2)
+
+* **Type 1. 기업 사용자**: Outlook·Teams에 들어간 Copilot처럼 회사가 승인한 도구의 제안을 받아들이는 수동적 사용
+* **Type 2. 파워 유저**: Claude Code·Cursor를 주 작업 환경으로 쓰고, MCP로 도구를 엮어 에이전트에게 작업 흐름 전체를 맡김
+* **격차가 벌어지는 이유**: 쓸수록 쌓이는 학습 효과, 단일 벤더 종속, 대기업의 느린 도입(구매·보안 심사·배포·교육에 1~2년)
+* 같은 회사 안에서도 상위 5% 사용자는 중간값 직원보다 AI에 메시지를 6배 많이 보낸다 (OpenAI 조사)
+
+<!--
+출처: Michael Kerkhoff (Context Studios), "The AI Productivity Gap: Two Kinds of Users Are Emerging — And The Divide Is Unbridgeable", 2026-02-02 (2026-05-31 갱신)
+https://www.contextstudios.ai/blog/the-ai-productivity-gap-two-kinds-of-users-are-emerging-and-the-divide-is-unbridgeable
+
+원문
+- "Type 1 users consume AI features. Type 2 users compose AI systems."
+- "The AI Productivity Gap isn't gradual. It's a cliff."
+- "What's emerging isn't a spectrum. It's a binary."
+
+글에 나온 수치
+- OpenAI 자체 조사: AI 활용 상위 5%(95th percentile) 직원은 같은 회사 중간값 직원보다 AI 도구에 메시지를 6배 많이 보냄
+- Complexity Science Hub 연구(Science 게재): 전 세계 AI 생성 코드 비중 2022년 5% → 2024년 말 약 30%. 생산성 향상은 숙련 개발자에게 집중, 주니어는 도입률 37%지만 생산성 향상은 거의 없음
+- OpenAI 보고서가 인용한 MIT 연구: 공식 LLM 구독을 산 회사는 40%뿐이지만, 90% 이상의 회사에서 직원들이 개인 AI 도구를 업무에 씀
+- 대기업 도입 기간(저자 추정): 구매 6~12개월, 보안 심사 3~6개월, IT 배포 2~4개월, 교육 1~2개월
+
+저자의 권고: 단일 벤더 전략 버리기, 도입률이 아닌 성과 측정, 특정 도구 교육이 아닌 AI 리터러시 투자, 섀도 AI를 규제 대상이 아닌 시장 정보로 보기.
+참고: 저자는 AI 컨설팅·개발 회사 대표. 본문 FAQ에서는 개별 기업은 멀티 모델 전략으로 격차를 좁힐 수 있다고도 말한다.
+-->
 
 ---
 
