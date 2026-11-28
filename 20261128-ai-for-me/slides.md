@@ -217,6 +217,264 @@ https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what
 
 ---
 
+## AI와 함께 기록 정리
+
+----
+
+
+---
+layout: two-cols-header
+---
+
+### Quick Basic 프로그램 보관소
+
+::left::
+
+* **목적**: 1990년대에 QuickBasic으로 만든 DOS 프로그램을 웹에서 다시 실행
+* **기술 스택**
+    - HTML, CSS, JavaScript
+    - Canvas, Web Audio
+* **인프라**
+    - GitHub Pages
+
+[qb-attic.benelog.net](https://qb-attic.benelog.net/) · [GitHub](https://github.com/benelog/qb-attic)
+
+::right::
+
+![](./case-qb-attic.png)
+
+---
+layout: two-cols-header
+---
+
+### 갈무리 보관소
+
+::left::
+
+* **목적**: 1990년대 PC통신 갈무리 글을 옛 통신 프로그램 '이야기 5.3' 화면으로 보여 주는 사이트
+* **기술 스택**
+    - HTML, CSS, JavaScript
+    - Web Audio (모뎀 접속음 합성)
+    - Python (글 변환)
+* **인프라**
+    - GitHub Pages
+
+[atdt.benelog.net](https://atdt.benelog.net/) · [GitHub](https://github.com/benelog/atdt)
+
+::right::
+
+![](./case-atdt.png)
+
+---
+layout: two-cols-header
+---
+
+### Pages
+
+::left::
+
+* **목적**: 발표 자료, 분석 글, 옛 문서를 한 저장소에 모아 배포 (이 발표 자료도 여기에)
+* **기술 스택**
+    - Slidev (Markdown 슬라이드, PDF 내보내기)
+    - 정적 HTML
+    - Python (아래아한글 3.0 문서 변환, 페이스북 글 분석)
+* **인프라**
+    - GitHub Pages, GitHub Actions (빌드·배포)
+
+[pages.benelog.net](https://pages.benelog.net/) · [GitHub](https://github.com/benelog/pages)
+
+::right::
+
+![](./case-pages.png)
+
+---
+layout: two-cols-header
+---
+
+### diary.benelog.net 디자인 개편
+
+::left::
+
+* **목적**: 주로 여가 활동에 대한 일기
+* **개편** (2026.9)
+    - PC통신 스타일의 텍스트 메뉴로 글 탐색
+    - 글 끝 구분선과 줄 단위로 나타나는 표시 효과
+* **기술 스택**: Hugo, hugo.386k 테마, 둥근모꼴 글꼴
+* **인프라**: Netlify
+
+[diary.benelog.net](https://diary.benelog.net/) · [GitHub](https://github.com/benelog/diary)
+
+::right::
+
+![](./case-diary.png)
+
+---
+layout: two-cols-header
+---
+
+### bookshelf.benelog.net 디자인 개편
+
+::left::
+
+* **목적**: 읽은 책의 독서 기록
+* **개편** (2026.9~10)
+    - 독서 기록장 스타일 UI
+    - 입체 표지 이미지, 태그 목록에 표지 표시
+* **기술 스택**: Hugo, PaperCSS 테마를 고친 fork
+* **인프라**: Netlify
+
+[bookshelf.benelog.net](https://bookshelf.benelog.net/) · [GitHub](https://github.com/benelog/bookshelf)
+
+::right::
+
+![](./case-bookshelf.png)
+
+---
+layout: two-cols-header
+---
+
+### blog.benelog.net 디자인 개편
+
+::left::
+
+* **목적**: 한국어 개발 블로그 '개발수양록'
+* **개편** (2026.2)
+    - 헤더 검색창, 홈의 최근 글 목록, 모바일 헤더
+    - 이후 옛 글을 JDK 25 등 최신 기준으로 다시 씀
+* **기술 스택**: JBake, Gradle, AsciiDoc, FreeMarker
+* **인프라**: Netlify
+
+[blog.benelog.net](https://blog.benelog.net/) · [GitHub](https://github.com/benelog/blog)
+
+::right::
+
+![](./case-blog.png)
+
+---
+layout: two-cols-header
+---
+
+### tech.benelog.net
+
+::left::
+
+* **목적**: 개발수양록의 영어판 (2026.10 시작)
+* **개편**: 개발수양록과 같은 디자인·도구로 새로 만들고, 글을 영어로 옮김
+* **기술 스택**: JBake, Gradle, AsciiDoc, giscus (댓글)
+* **인프라**: Netlify (빌드 때 JDK 25를 내려받음), Netlify DNS
+
+[tech.benelog.net](https://tech.benelog.net/) · [GitHub](https://github.com/benelog/tech)
+
+::right::
+
+![](./case-tech.png)
+
+---
+layout: two-cols-header
+---
+
+### YouTube 채널 Benelog's tech net
+
+::left::
+
+* **목적**: tech.benelog.net 글을 바탕으로 만든 짧은 해설 영상
+* **구성**
+    - 영어 내레이션, 2~3분 길이
+    - 영상 7개 (2026.11 기준)
+
+[youtube.com/@tech-benelog-net](https://www.youtube.com/@tech-benelog-net)
+
+::right::
+
+![](./case-youtube.png)
+
+---
+layout: two-cols-header
+---
+
+### 개인 지식 챗봇 benelog-archivist
+
+::left::
+
+* **목적**: 내 글과 기록을 바탕으로 답하고, 아침마다 브리핑을 보내는 Telegram 챗봇
+* **기술 스택**
+    - Hermes Agent (LLM 에이전트), Python
+    - kqmd (한국어 검색 MCP 서버)
+    - LLM: OpenAI Codex (ChatGPT 구독)
+* **인프라**
+    - Modal (메시지가 올 때만 켜지는 컨테이너, 무료 한도 안에서 운영)
+    - Telegram Bot webhook
+
+[GitHub](https://github.com/benelog/hermes-modal)
+
+::right::
+
+![](./case-hermes-modal.png)
+
+<style>
+img { max-height: 430px; }
+</style>
+
+---
+
+### benelog-archivist: 프로그램 구조
+
+![](./hermes-modal-flow.png)
+
+<style>
+img { height: 480px; display: block; margin: 0 auto; }
+</style>
+
+<!--
+원본 다이어그램: ./hermes-modal-flow.drawio
+- gateway 컨테이너: max_containers=1, scaledown_window=600초, min_containers 미지정. 첫 메시지는 cold start로 몇 초~십수 초 늦을 수 있다.
+- Volume 5개: hermes-home, hermes-workspace, qmd-cache, qmd-config, book-rank (그림에는 둘만).
+- cron_tick 은 Hermes cron 이 돌 시각에 gateway 를 깨워 두는 Modal Cron. Hermes cron 자체는 gateway 안에서 돈다.
+- runtime 에서 만들어진 skill 은 agent:end 훅이 commit_skills 함수를 불러 이 저장소에 push.
+- book_rank_page: 날짜별 순위 표 웹 페이지(Modal fastapi_endpoint).
+-->
+
+---
+
+### benelog-archivist: 검색 인덱싱
+
+* **kqmd**: [QMD](https://github.com/tobi/qmd)에 [Kiwi](https://github.com/bab2min/Kiwi) 한국어 형태소 분석을 더한 fork
+    - BM25 키워드 검색 + 벡터 검색 + 재순위화(rerank)
+    - 임베딩·재순위화·질의 확장 모델(GGUF)을 내려받아 CPU에서 실행. 외부 임베딩 API 없음
+    - 복합어, 한영 혼합 붙여쓰기도 찾음 (검색 재현율 QMD 23% → K-QMD 100%, kqmd 벤치마크)
+* **인덱싱 대상**: GitHub 저장소 6개의 Markdown·AsciiDoc
+    - blog, wiki, devnote, bookshelf, bookshelf-it, diary
+* **갱신**: `sync_qmd`가 저장소를 clone/pull → `qmd update` → `qmd embed`
+* Hermes에는 `qmd mcp`로 MCP 서버로 붙음
+
+<!--
+- 저장소 목록: hermes-modal 의 scripts/qmd_repos.yml
+- QMD_LLAMA_GPU=false 로 CPU 에서 임베딩/재순위화. 색인과 모델은 Volume qmd-cache 에.
+- kqmd 벤치마크: search recall 26개 질의 QMD 23% → K-QMD 100%, query recall 11개 QMD 0% → K-QMD 82% (kqmd README).
+- kqmd@2.1.0-kqmd.1 을 npm 으로 설치.
+-->
+
+---
+
+### benelog-archivist: 하는 일
+
+* **질문에 답하기**: 내 블로그·위키·독서 기록·일기에서 찾아서 답함
+* **정해진 시각의 브리핑** (Hermes cron, 정의는 Git으로 관리)
+    - 매일 07:00 AI 비용 관련 뉴스 브리핑
+    - 매일 07:00 영어 학습 자료에서 무작위로 고른 영어 표현 5개
+    - 매주 토요일 07:00 지난 1주일의 Git 커밋으로 본 학습·활동 보고
+* **책 순위 보고**: 매일 07:00 YES24·교보문고·알라딘 순위와 전날 대비 변동
+    - Telegram에서 `/kyobo 117`처럼 수동 기록도
+* **스스로 늘어나는 skill**: 대화 중 만든 skill을 저장소에 자동 커밋
+
+<!--
+- cron 정의: cron_jobs/*.json (ai-cost-news, english-random-expressions, weekly-git-activity)
+- 책 순위: scripts/book_rank.py. 교보문고는 클라우드 IP에 빈 응답을 줘서 Jina Reader 로 다시 받음.
+- 날짜별 순위 표: https://benelog--book-rank.modal.run
+-->
+
+---
+
 ## AI와 함께 글쓰기
 
 ---
@@ -260,6 +518,8 @@ YES24: https://www.yes24.com/product/goods/199971666
     * Claude와 Codex를 함께 사용 
 * Claude 말투를 그대로 남기지 말자
     * [한국어 기술 글쓰기 공통 지침](https://github.com/benelog/korean-tech-writing/blob/main/skills/korean-tech-writing/SKILL.md)을 정의해서 사용
+
+---
 
 ## 프로그램 개발
 
@@ -408,27 +668,6 @@ layout: two-cols-header
 layout: two-cols-header
 ---
 
-### Quick Basic 프로그램 보관소
-
-::left::
-
-* **목적**: 1990년대에 QuickBasic으로 만든 DOS 프로그램을 웹에서 다시 실행
-* **기술 스택**
-    - HTML, CSS, JavaScript
-    - Canvas, Web Audio
-* **인프라**
-    - GitHub Pages
-
-[qb-attic.benelog.net](https://qb-attic.benelog.net/) · [GitHub](https://github.com/benelog/qb-attic)
-
-::right::
-
-![](./case-qb-attic.png)
-
----
-layout: two-cols-header
----
-
 ### 1997년 신촌 캠퍼스 산책 게임
 
 ::left::
@@ -452,23 +691,23 @@ layout: two-cols-header
 layout: two-cols-header
 ---
 
-### 갈무리 보관소
+### Casual Games
 
 ::left::
 
-* **목적**: 1990년대 PC통신 갈무리 글을 옛 통신 프로그램 '이야기 5.3' 화면으로 보여 주는 사이트
+* **목적**: 브라우저에서 바로 하는 간단한 게임 22종 (포커, 볼링, 당구, 윷놀이, 주차 등)
 * **기술 스택**
-    - HTML, CSS, JavaScript
-    - Web Audio (모뎀 접속음 합성)
-    - Python (글 변환)
+    - HTML, CSS, JavaScript (ES 모듈, 빌드 없음)
+    - three.js (3D), cannon-es (물리)
+    - PWA (홈 화면에 설치)
 * **인프라**
-    - GitHub Pages
+    - Netlify
 
-[atdt.benelog.net](https://atdt.benelog.net/) · [GitHub](https://github.com/benelog/atdt)
+[casual-games.benelog.net](https://casual-games.benelog.net/) · [GitHub](https://github.com/benelog/casual-games)
 
 ::right::
 
-![](./case-atdt.png)
+![](./case-casual-games.png)
 
 ---
 layout: two-cols-header
@@ -491,6 +730,32 @@ layout: two-cols-header
 ::right::
 
 ![](./case-abc-library.png)
+
+---
+layout: two-cols-header
+---
+
+### ABC 도서관: Telegram으로 운영
+
+::left::
+
+* 운영자와 봇의 Telegram 대화방에서 명령
+    - `/renew`: 밴드 다시 로그인. 1회용 링크를 폰에서 열어 로그인
+    - `/scrap`: 밴드 수집(일일 배치) 실행
+    - `/weekly`: 카카오톡 대화방 주간 요약 실행
+* 배치 결과와 밴드 세션 만료를 Telegram으로 알림
+* **인프라**: Cloud Run 서비스(Telegram webhook), Secret Manager(밴드 로그인 세션)
+
+::right::
+
+![](./case-abc-telegram.png)
+
+<!--
+- 밴드 세션은 로그인 후 48시간에 끝난다. 배치가 끝날 때 만료가 24시간 안이면 Telegram 으로 알린다.
+- /renew: Cloud Run 서비스 abc-band-login 이 서울에서 창 없는 브라우저로 로그인 화면을 열고, 폰이 그 화면을 보며 직접 로그인. 새 세션을 Secret Manager 에 새 버전으로 올린다.
+- /scrap, /weekly: Cloud Run Admin API 로 abc-batch Job 을 인자를 바꿔 실행. 오늘 성공한 일일 배치가 있으면 /scrap 은 실행하지 않는다.
+- 밴드 글이나 회원 정보는 Telegram 으로 보내지 않는다.
+-->
 
 
 ---
