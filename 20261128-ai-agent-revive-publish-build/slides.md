@@ -884,6 +884,48 @@ layout: two-cols-header
 layout: two-cols-header
 ---
 
+### Kakao to Sheet
+
+::left::
+
+* **목적**: 카카오톡 단체방 메시지를 Google Sheet에 모아 주간 요약에 쓰는 Android 앱
+    - 공식 API가 없어 내 폰이 접근성 서비스로 말풍선을 읽음
+* **기술 스택**
+    - Kotlin (Android 접근성 서비스)
+    - Google Apps Script (시트 웹 앱)
+* **인프라**: Google Sheets
+
+[GitHub](https://github.com/benelog/kakao-to-google-sheet)
+
+::right::
+
+```text
+[폰: Kakao to Sheet 앱]
+  방을 열어 보는 동안 말풍선을 읽음
+        │ 묶어서 POST
+        ▼
+[Apps Script 웹 앱]
+        │
+        ▼
+[Google Sheet: 달마다 탭]
+        ▲ GET (기간별 메시지)
+        │
+[ABC 도서관 주간 요약 배치]
+```
+
+<!--
+- 원래 benelog/hermes-modal 의 kakao-collector/ 였다. 예전에는 Modal 에 저장하고 Hermes 가 요약했다.
+- 읽기 전용. 카톡에 글을 쓰지 않는다. 긴 메시지는 '전체보기'를 열어 전문을 읽고 바로 닫는다. 지난 대화는 자동 스크롤로 백필.
+- 시트는 이번 달·지난 달 탭만 남긴다. Apps Script 배포는 clasp.
+- 폰 DB 에는 30일 보관. 같은 메시지가 고쳐지면(잘린 본문 → 전문, 빈 날짜 → 날짜) uid 로 같은 행을 고친다.
+- 웹 앱이 하루 한 번 중복 행을 지우고 빈 날짜·시각을 앞뒤 행으로 추정한다(arrange).
+- 카카오톡 업데이트로 화면 id 가 바뀌면 캘리브레이션 모드로 다시 맞춘다.
+-->
+
+---
+layout: two-cols-header
+---
+
 ### Bank Sheet
 
 ::left::
@@ -949,6 +991,79 @@ layout: two-cols-header
 ::right::
 
 ![](./case-spider-silk.png)
+
+---
+layout: two-cols-header
+---
+
+### MD Lens
+
+::left::
+
+* **목적**: Markdown 파일을 터미널에서 보기 좋게 출력하는 명령줄 뷰어 (`mdl`)
+    - 제목은 큰 글꼴 이미지로, 그림은 터미널 안에 바로 표시
+    - 코드 문법 강조, 표, 체크 목록, 클릭되는 링크
+    - kitty·iTerm2 이미지 프로토콜이 없으면 반각 블록(`▀`)으로 대신 그림
+* **기술 스택**
+    - Go, goldmark (Markdown 파싱)
+* **배포**
+    - GitHub Releases (Linux, Windows 실행 파일)
+
+[GitHub](https://github.com/benelog/md-lens)
+
+::right::
+
+![](./case-md-lens.png)
+
+---
+layout: two-cols-header
+---
+
+### Obsidian Site
+
+::left::
+
+* **목적**: Obsidian 노트 저장소를 정적 웹 사이트로 만드는 생성기
+    - 노트 사이의 링크 그래프, `[[위키링크]]`, 역링크 자동 생성
+* **기술 스택**
+    - TypeScript, Node.js, marked
+* **배포**
+    - npm (`npx obsidian-site build`)
+    - GitHub Action (`benelog/obsidian-site@v1`)
+    - 바로 쓰는 [템플릿 저장소](https://github.com/benelog/obsidian-site-template)
+
+[npm](https://www.npmjs.com/package/obsidian-site) · [GitHub](https://github.com/benelog/obsidian-site)
+
+::right::
+
+![](./case-obsidian-site.png)
+
+---
+
+### 옛 도구를 Go로 다시 만들기
+
+| 도구 | 하는 일 | 처음 | 예전 구현 | Go 버전 |
+|---|---|---|---|---|
+| [One FTP Server](https://github.com/benelog/one-ftpserver) | 명령 한 줄로 띄우는 FTP 서버 | 2012 | Java, jar | v2.2.0 |
+| [Uploader](https://github.com/benelog/uploader) | 웹 브라우저로 서버에 파일 올리기 | 2011 | Java, WAR (서블릿 컨테이너) | v2.1.0 |
+| [Shell Proxy](https://github.com/benelog/shell-proxy) | HTTP로 셸 명령 실행, 결과는 JSON | 2014 | Java | v2.1.0 |
+
+* JVM 없이 실행 파일 하나: 내려받아 바로 실행 (Linux, Windows, arm64)
+* 설정 파일 없이 옵션만으로: 비밀번호는 시작할 때 만들어 출력
+    - FTPS 인증서도 메모리에서 만듦 → 키 저장소(`.jks`) 불필요
+* 큰 파일도 메모리에 담지 않고 디스크로 바로 씀 (1GiB 업로드에 RSS 10MiB 미만)
+* Shell Proxy에는 브라우저 터미널 추가 (PTY + xterm.js, `vi`·`top` 실행)
+
+<style>
+table { font-size: 20px; }
+</style>
+
+<!--
+- One FTP Server: fclairamb/ftpserverlib 사용. 예전 버전은 jar 안의 ftpkeystore.jks 를 매번 작업 디렉터리에 복사했고 그 비밀번호가 소스에 있었다. --timeout=30m 처럼 정해진 시간 뒤 스스로 종료. --cert/--key 로 Let's Encrypt 인증서도.
+- Uploader: HTTP Basic 인증이 기본. 사용자 이름은 OS 계정, 비밀번호는 시작할 때마다 128비트 난수. HTML 템플릿은 go:embed 로 실행 파일 안에.
+- Shell Proxy: stateless 모드(명령 하나 → JSON)와 --interactive 모드(creack/pty + gorilla/websocket). TLS 없음 → 믿을 수 있는 네트워크에서만.
+- 모두 2026년 8~9월에 Go 로 다시 작성.
+-->
 
 ---
 
