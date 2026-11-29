@@ -174,16 +174,6 @@ Anthropic 팀은 풀 리퀘스트 위험도를 세 단계로 나눠 사람 승�
 
 ---
 
-### 대기업이 AI 시대에 불리한 점
-
-* **엄격한 보안 요건**
-    - 새 도구 도입에도 신중한
-    - 이미 도입한 도구의 기능 제한 (예: 휴대폰으로 에이전트 제어)
-* **기존의 조직 구조, 의사결정 체계**
-    - 실행은 AI로 빨라져도, 이해관계자가 많을수록 방향을 맞추고 승인받는 데 시간이 든다
-
----
-
 ### 두 종류의 AI 사용자
 
 > Type 1 사용자는 AI 기능을 **소비**하고, Type 2 사용자는 AI 시스템을 **조합**한다. 생산성 격차는 점진적이지 않다. 절벽이다.
@@ -349,17 +339,6 @@ layout: two-cols-header
 ::right::
 
 ![](./case-blog.png)
-
----
-
-### 회사 블로그 기고
-
--  [AI 시대의 개발자를 꿈꾸는 학생 개발자에게](https://d2.naver.com/helloworld/1975819) (네이버 D2, 2026.10.27)
-    - 15만회 이상 조회 
-    - [조선일보 보도](https://www.chosun.com/economy/tech_it/2026/10/29/6C27HIX54ZC6BNHUYVQN3E2SS4/) (2026.10.29)
-
-> 29일 네이버 기술 블로그 D2에 따르면, 정상혁 네이버 기술 조직 리더는 지난 27일 ‘AI 시대의 개발자를 꿈꾸는 학생 개발자에게’라는 글을 공개했다. 2018년 쓴 ‘백엔드 개발자를 꿈꾸는 학생 개발자에게’의 후속편이다. 정 리더는 옛 글만 접한 학생들에게 현재 상황에 맞지 않는 정보를 줄 수 있다는 우려에 지난해 말 학생들의 질문을 받아 새 글을 썼다고 설명했다.
-
 
 ---
 
@@ -649,7 +628,7 @@ layout: two-cols-header
 
 ::left::
 
-* **목적**: 영어 단어·문장을 카드로 외우는 학습 앱과, 이 앱으로 웹 개발을 설명하는 책
+* **목적**: 단어·문장·개념의 뜻을 카드로 뒤집으며 익히는 학습 앱과, 이 앱으로 웹 개발을 설명하는 책
 * **기술 스택**
     - Go, Gin, html/template, htmx, PWA
     - 책: AsciiDoc
@@ -685,6 +664,28 @@ layout: two-cols-header
 ::right::
 
 ![](./case-book-play.jpg)
+
+---
+layout: two-cols-header
+---
+
+### Sim Office
+
+::left::
+
+* **목적**: 미국 바닷가 도시의 IT 회사 직원이 되어 출퇴근·회의·점심·장보기를 겪으며 영어 대화를 익히는 오픈 월드 3D 게임
+    - 대사를 듣고 네 가지 보기에서 알맞은 대답 고르기
+    - 15일 미션: 스탠드업, 코드 리뷰, 고객 협상, 출장 등
+* **기술 스택**
+    - HTML, CSS, JavaScript (빌드 없음), three.js
+    - 브라우저 TTS, DoltHub (대화 데이터 공개 사본)
+* **인프라**: GitHub Pages
+
+[sim-office.benelog.net](https://sim-office.benelog.net/) · [GitHub](https://github.com/benelog/sim-office)
+
+::right::
+
+![](./case-sim-office.png)
 
 ---
 layout: two-cols-header
