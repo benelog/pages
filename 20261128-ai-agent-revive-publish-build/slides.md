@@ -1039,30 +1039,90 @@ layout: two-cols-header
 ![](./case-obsidian-site.png)
 
 ---
+layout: two-cols-header
+---
 
-### 옛 도구를 Go로 다시 만들기
+### One FTP Server
 
-| 도구 | 하는 일 | 처음 | 예전 구현 | Go 버전 |
-|---|---|---|---|---|
-| [One FTP Server](https://github.com/benelog/one-ftpserver) | 명령 한 줄로 띄우는 FTP 서버 | 2012 | Java, jar | v2.2.0 |
-| [Uploader](https://github.com/benelog/uploader) | 웹 브라우저로 서버에 파일 올리기 | 2011 | Java, WAR (서블릿 컨테이너) | v2.1.0 |
-| [Shell Proxy](https://github.com/benelog/shell-proxy) | HTTP로 셸 명령 실행, 결과는 JSON | 2014 | Java | v2.1.0 |
+::left::
 
-* JVM 없이 실행 파일 하나: 내려받아 바로 실행 (Linux, Windows, arm64)
-* 설정 파일 없이 옵션만으로: 비밀번호는 시작할 때 만들어 출력
-    - FTPS 인증서도 메모리에서 만듦 → 키 저장소(`.jks`) 불필요
-* 큰 파일도 메모리에 담지 않고 디스크로 바로 씀 (1GiB 업로드에 RSS 10MiB 미만)
-* Shell Proxy에는 브라우저 터미널 추가 (PTY + xterm.js, `vi`·`top` 실행)
+* **목적**: 명령 한 줄로 띄우는 FTP 서버
+    - 설정 파일 없이 옵션만으로, 접속 명령을 출력
+    - FTPS 인증서도 메모리에서 만듦
+* **기술 스택**: 2012년 Java → Go, ftpserverlib
+* **배포**: GitHub Releases
+
+[GitHub](https://github.com/benelog/one-ftpserver)
+
+::right::
+
+![](./case-one-ftpserver.png)
 
 <style>
-table { font-size: 20px; }
+img { max-height: 430px; display: block; margin: 0 auto; }
 </style>
 
 <!--
-- One FTP Server: fclairamb/ftpserverlib 사용. 예전 버전은 jar 안의 ftpkeystore.jks 를 매번 작업 디렉터리에 복사했고 그 비밀번호가 소스에 있었다. --timeout=30m 처럼 정해진 시간 뒤 스스로 종료. --cert/--key 로 Let's Encrypt 인증서도.
-- Uploader: HTTP Basic 인증이 기본. 사용자 이름은 OS 계정, 비밀번호는 시작할 때마다 128비트 난수. HTML 템플릿은 go:embed 로 실행 파일 안에.
-- Shell Proxy: stateless 모드(명령 하나 → JSON)와 --interactive 모드(creack/pty + gorilla/websocket). TLS 없음 → 믿을 수 있는 네트워크에서만.
-- 모두 2026년 8~9월에 Go 로 다시 작성.
+- 접속할 curl·wget 명령을 시작할 때 출력. --ssl 만 주면 FTPS, 키 저장소(.jks) 불필요.
+- 예전 버전은 jar 안의 ftpkeystore.jks 를 매번 작업 디렉터리에 복사했고 그 비밀번호가 소스에 있었다.
+- --timeout=30m 처럼 정해진 시간 뒤 스스로 종료. --cert/--key 로 Let's Encrypt 인증서도.
+- 캡처: ~/Public 을 홈으로 띄우고 curl 로 올린 뒤 목록을 받은 실제 출력.
+-->
+
+---
+layout: two-cols-header
+---
+
+### Uploader
+
+::left::
+
+* **목적**: 웹 브라우저로 서버에 파일을 올리는 도구
+    - 비밀번호는 시작할 때마다 새로 만들어 출력
+    - 큰 파일도 디스크로 바로 씀 (1GiB에 RSS 10MiB)
+* **기술 스택**: 2011년 Java(WAR) → Go, `net/http`
+* **배포**: GitHub Releases
+
+[GitHub](https://github.com/benelog/uploader)
+
+::right::
+
+![](./case-uploader.png)
+
+<style>
+img { max-height: 430px; display: block; margin: 0 auto; }
+</style>
+
+<!--
+- SSH 를 쓸 수 없을 때 받는 쪽에서 실행. 사용자는 OS 계정, 비밀번호는 128비트 난수. HTML 템플릿은 go:embed.
+- 예전에는 WAR 를 서블릿 컨테이너에 배포해야 했다. URL(/form.html, /upload.html)은 그대로 유지.
+- --no-auth 로 예전처럼 인증 없이도 띄울 수 있다. TLS 는 없으니 믿을 수 있는 네트워크에서만.
+-->
+
+---
+layout: two-cols-header
+---
+
+### Shell Proxy
+
+::left::
+
+* **목적**: HTTP로 셸 명령을 실행하는 서버
+    - 기본: 명령 하나 → 결과 JSON
+    - `--interactive`: 브라우저 터미널에서 `vi`·`top` 실행
+* **기술 스택**: 2014년 Java → Go, PTY, WebSocket, xterm.js
+* **배포**: GitHub Releases
+
+[GitHub](https://github.com/benelog/shell-proxy)
+
+::right::
+
+![](./case-shell-proxy.png)
+
+<!--
+- HTTP Basic 인증은 끌 수 없다. creack/pty, gorilla/websocket.
+- 캡처: --interactive 로 띄워 /term 에서 vi 로 main.go 를 연 화면.
+- TLS 없음 → localhost, 사설망, 내 컨테이너에서만.
 -->
 
 ---
